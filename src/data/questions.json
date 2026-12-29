@@ -1,0 +1,5156 @@
+[
+  {
+    "id": 1,
+    "question": "Hệ thống nào được liệt kê bên dưới chính là Enterprise System?",
+    "options": [
+      "Enterprise Resource Planning",
+      "Phần mềm kế toán",
+      "Phần mềm quản lý bán hàng",
+      "E-commerce website"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 2,
+    "question": "Mô tả nào là SAI về Enterprise Resource Planning?",
+    "options": [
+      "ERP tích hợp quy trình nghiệp vụ theo chức năng và xuyên chức năng (functional and cross-functional business processes)",
+      "ERP hỗ trợ cho các hoạt động nghiệp vụ bên trong của tổ chức",
+      "ERP chỉ phù hợp cho các doanh nghiệp có quy mô nhỏ và vừa",
+      "ERP bao gồm Operations (Production), Human Resources, Finance and Accounting, Sales and Distribution, and Procurement"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 3,
+    "question": "Mô tả nào là ĐÚNG về khái niệm của transaction data",
+    "options": [
+      "Dữ liệu được phát sinh sau khi người dùng hoàn tất 1 xử lý hay thao tác",
+      "Dữ liệu được phát sinh sau khi người dùng tạo thành công cấu trúc tổ chức",
+      "Dữ liệu được phát sinh sau khi người dùng tạo thành công dữ liệu về material",
+      "Dữ liệu được phát sinh sau khi người dùng tạo thành công dữ liệu về vendor và customer"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 4,
+    "question": "Đáp án nào bên dưới là 1 dạng của Transaction data:",
+    "options": [
+      "Company code",
+      "Material document",
+      "Customer",
+      "Storage location"
+    ],
+    "answer": 1,
+    "points": 0.25,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 5,
+    "question": "Mô tả nào là ĐÚNG về khái niệm của Master data",
+    "options": [
+      "Master data mô tả dữ liệu về cấu trúc phân cấp trong tổ chức",
+      "Master data mô tả dữ liệu hoạch định chiến lược chung của tổ chức",
+      "Master data mô tả đối tượng/thực thể chính có liên kết với tổ chức và xuất hiện tại nhiều bước xử lý/nghiệp vụ",
+      "Master data mô tả dữ liệu phát sinh từ phân hệ bán hàng và mua hàng"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 6,
+    "question": "Đáp án nào bên dưới là 1 dạng của Master data:",
+    "options": [
+      "Vendor",
+      "Delivery document",
+      "Plant",
+      "Shipping point"
+    ],
+    "answer": 0,
+    "points": 0.1,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 7,
+    "question": "Master data nào là phức tạp nhất trong Enterprise System",
+    "options": [
+      "Material master",
+      "Vendor master",
+      "Customer master",
+      "Company code"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 8,
+    "question": "Mô tả nào là ĐÚNG về khái niệm của Organizational data",
+    "options": [
+      "Organizational data được phát sinh sau mỗi bước nghiệp vụ/xử lý",
+      "Organizational data mô tả dữ liệu về 1 quy trình nghiệp vụ hoàn chỉnh của Enterprise System",
+      "Organizational data được phát sinh sau mỗi nghiệp vụ kế toán",
+      "Organizational data mô tả dữ liệu về cấu trúc của tổ chức"
+    ],
+    "answer": 3,
+    "points": 0.25,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 9,
+    "question": "Đáp án nào bên dưới là 1 dạng của Organizational data:",
+    "options": [
+      "Storage location",
+      "Material",
+      "Purchase order",
+      "Requisition"
+    ],
+    "answer": 0,
+    "points": 0.1,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 10,
+    "question": "Master data nào xuất hiện nhiều nhất ở hầu hết quy trình nghiệp vụ trong tổ chức",
+    "options": [
+      "Client",
+      "Vendor",
+      "Material",
+      "Customer"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 11,
+    "question": "Organizational data nào bên dưới là cấp cao nhất trong ERP",
+    "options": [
+      "Client",
+      "Company code",
+      "Plant",
+      "Storage location"
+    ],
+    "answer": 0,
+    "points": 0.1,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 12,
+    "question": "Organizational data nào sau đây đại diện cho thực thể pháp lý, chịu trách nhiệm hạch toán và báo cáo tài chính riêng biệt",
+    "options": [
+      "Client",
+      "Company code",
+      "Plant",
+      "Purchasing organization"
+    ],
+    "answer": 1,
+    "points": 0.1,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 13,
+    "question": "Phát biểu nào bên dưới là SAI",
+    "options": [
+      "1 Plant chỉ thuộc về 1 Company code duy nhất",
+      "1 Company codes gồm nhiều Plants",
+      "1 Company code gồm nhiều Plants, và 1 Plant gồm nhiều Storage locations",
+      "1 Plant thuộc nhiều Company code khác nhau, nhưng phải chung 1 Client"
+    ],
+    "answer": 3,
+    "points": 0.25,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 14,
+    "question": "Phát biểu nào bên dưới là SAI về Plant",
+    "options": [
+      "Plant là Organizational data",
+      "Plant chỉ dành riêng cho phân hệ Mua hàng (Procurement) và Quản lý Kho (Inventory)",
+      "Plant có thể là 1 cơ sở để sản xuất sản phẩm hoặc tư vấn/thực hiện dịch vụ",
+      "Plant có thể là 1 văn phòng"
+    ],
+    "answer": 1,
+    "points": 0.1,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 15,
+    "question": "Phát biểu nào bên dưới là SAI về material type là Raw material",
+    "options": [
+      "Raw material được mua từ nhà cung cấp khác",
+      "Có thể bán Raw material cho khách hàng",
+      "Raw material được dùng để sản xuất Semifinished goods và Finished goods",
+      "Tổ chức thuộc lĩnh vực sản xuất sử dụng nhiều Raw material"
+    ],
+    "answer": 1,
+    "points": 0.3,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 16,
+    "question": "Phát biểu nào bên dưới là SAI về material type là Semifinished Goods",
+    "options": [
+      "Semifinished Goods được tạo từ Raw material",
+      "Có thể bán Semifinished Goods cho khách hàng",
+      "Semifinished Goods được dùng để sản xuất Finished goods",
+      "Tổ chức thuộc lĩnh vực sản xuất sử dụng nhiều Semifinished Goods"
+    ],
+    "answer": 1,
+    "points": 0.1,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 17,
+    "question": "Phát biểu nào bên dưới là SAI về material type là Finished Goods",
+    "options": [
+      "Finished Goods được mua từ nhà cung cấp khác",
+      "Có thể bán Finished Goods cho khách hàng",
+      "Finished Goods được sản xuất từ Semifinished goods và Raw material",
+      "Tổ chức thuộc lĩnh vực sản xuất tạo ra Finished Goods"
+    ],
+    "answer": 0,
+    "points": 0.3,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 18,
+    "question": "Phát biểu nào bên dưới là SAI về material type là Trading Goods",
+    "options": [
+      "Trading Goods được mua từ nhà cung cấp khác",
+      "Có thể bán Trading Goods cho khách hàng",
+      "Trading Goods được sản xuất từ Semifinished goods và Raw material",
+      "Tổ chức thuộc lĩnh vực bán lẻ kinh doanh Trading Goods"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 19,
+    "question": "Trading Goods khác với Raw material ở những đặc điểm sau:",
+    "options": [
+      "Trading Goods được bán trực tiếp cho khách hàng, nhưng Raw material không được bán",
+      "Trading Goods được sản xuất, nhưng Raw material được mua từ nhà cung cấp",
+      "Trading Goods được mua từ nhà cung cấp, nhưng Raw material do doanh nghiệp sản xuất ra",
+      "Doanh nghiệp thuộc lĩnh vực bán lẻ sử dụng Trading Goods và Raw material"
+    ],
+    "answer": 0,
+    "points": 0.25,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 20,
+    "question": "Trading Goods khác với Finished goods ở những đặc điểm sau:",
+    "options": [
+      "Trading Goods được bán trực tiếp cho khách hàng, nhưng Finished goods không được bán",
+      "Trading Goods được sản xuất, nhưng Finished goods được mua từ nhà cung cấp",
+      "Trading Goods được mua từ nhà cung cấp, nhưng Finished goods được sản xuất",
+      "Doanh nghiệp thuộc lĩnh vực tư vấn dịch vụ sử dụng Trading Goods và Finished goods"
+    ],
+    "answer": 2,
+    "points": 0.25,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 21,
+    "question": "Semifinished Goods giống với Finished Goods ở đặc điểm sau:",
+    "options": [
+      "Semifinished Goods và Finished goods đều được bán trực tiếp cho khách hàng",
+      "Semifinished Goods và Finished goods đều được mua từ nhà cung cấp",
+      "Semifinished Goods và Finished goods đều được sản xuất từ Raw material",
+      "Doanh nghiệp thuộc lĩnh vực bán lẻ sử dụng Semifinished Goods và Finished goods"
+    ],
+    "answer": 2,
+    "points": 0.1,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 1,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 22,
+    "question": "Finished Goods giống với Trading Goods ở đặc điểm sau:",
+    "options": [
+      "Trading Goods và Finished goods đều được bán trực tiếp cho khách hàng",
+      "Trading Goods và Finished goods đều được mua từ nhà cung cấp",
+      "Trading Goods và Finished goods đều được sản xuất từ Raw material",
+      "Doanh nghiệp thuộc lĩnh vực bán lẻ sử dụng Trading Goods và Finished goods"
+    ],
+    "answer": 0,
+    "points": 0.3,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 1,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 23,
+    "question": "Chứng từ ghi nhận transaction data được gọi là",
+    "options": [
+      "Transaction document",
+      "Transaction receipt",
+      "Transaction order",
+      "Transaction issues"
+    ],
+    "answer": 0,
+    "points": 0.25,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 24,
+    "question": "Khái niệm nào bên dưới là Đúng về Reporting",
+    "options": [
+      "Phương thức mà người dùng xem và phân tích dữ liệu dự báo trong tương lai (Predictive data)",
+      "Phương thức mà người dùng cấu hình organizational data",
+      "Phương thức mà người dùng tạo master data",
+      "Phương thức mà người dùng xem và phân tích dữ liệu quá khứ và dữ liệu giao dịch hiện tại (historical and transaction data)"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 25,
+    "question": "Hệ thống nào bên dưới kết nối ERP với khách hàng, hỗ trợ quản lý marketing, bán hàng và dịch vụ chăm sóc khách hàng:",
+    "options": [
+      "Customer Relationship Management",
+      "Supply Chain Management",
+      "Supplier Relationship Management",
+      "Product Lifecycle Management"
+    ],
+    "answer": 0,
+    "points": 0.3,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 26,
+    "question": "Hệ thống nào bên dưới có chức năng quản lý quy trình hỏi giá (quotation) và xử lý hợp đồng (contract) với nhà cung cấp",
+    "options": [
+      "Customer Relationship Management",
+      "Supply Chain Management",
+      "Supplier Relationship Management",
+      "Product Lifecycle Management"
+    ],
+    "answer": 2,
+    "points": 0.25,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 27,
+    "question": "Hệ thống nào bên dưới hỗ trợ hoạch định các yêu cầu sản xuất và tối ưu hóa hoạt động vận chuyển material và dịch vụ hậu cần (logistic)",
+    "options": [
+      "Customer Relationship Management",
+      "Supply Chain Management",
+      "Supplier Relationship Management",
+      "Product Lifecycle Management"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 28,
+    "question": "Hệ thống nào bên dưới quản trị hoạt động nghiên cứu, thiết kế và quản lý sản phẩm",
+    "options": [
+      "Customer Relationship Management",
+      "Supply Chain Management",
+      "Supplier Relationship Management",
+      "Product Lifecycle Management"
+    ],
+    "answer": 3,
+    "points": 0.1,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 29,
+    "question": "Các giá trị US00, MI00 và FG00 chính là organizational data nào?",
+    "options": [
+      "Client, Company code và Plant",
+      "Company code, Plant và Division",
+      "Company code, Plant và Storage location",
+      "Company code, Plant và Shipping point"
+    ],
+    "answer": 2,
+    "points": 0.25,
+    "difficulty": 3,
+    "rawDifficulty": 4,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": [
+      "/diagrams/p8_1.png"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Với cấu hình material như 2 hình trên, thì sales order có thể tạo dành cho sales area nào?",
+    "options": [
+      "UE00, WH và MI00",
+      "UE00, WH và UTIL",
+      "UE00, WH và TG00",
+      "UE00, WH và AS"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 4,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": [
+      "/diagrams/p9_1.png",
+      "/diagrams/p9_2.png"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Thuật ngữ nào đề cập đến các quy trình kinh doanh không được thực hiện bởi một nhóm hay một chức năng?",
+    "options": [
+      "Silo Effect",
+      "Cross-Functional",
+      "Functional Structure",
+      "Enterprise Systems"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 32,
+    "question": "Thuật ngữ nào đề cập đến một hệ thống trong đó nhân viên tác nghiệp chỉ tập trung hoàn tất phần việc của mình, mà không quan tâm đến bối cảnh chung của toàn bộ qui trình nghiệp vụ?",
+    "options": [
+      "ERP Effect",
+      "Cross-Functional",
+      "Functional Structure",
+      "Silo Effect"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 33,
+    "question": "Hệ thống nào hỗ trợ quy trình kinh doanh từ khi bắt đầu cho đến khi kết thúc",
+    "options": [
+      "Management System",
+      "Accounting System",
+      "Enterprise System",
+      "Document System"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 34,
+    "question": "Mô tả nào sau đây là đúng nhất khi nói về lợi ích mang lại nếu qui trình nghiệp vụ được quản lý bởi hệ thống ERP?",
+    "options": [
+      "Qui trình nghiệp vụ có thể được kiểm soát dễ dàng, từ đó có thể cải thiện qui trình để tăng hiệu quả quản lý.",
+      "Qui trình nghiệp vụ đòi hỏi ít nhân sự tham gia hơn.",
+      "Qui trình nghiệp vụ có thể được thực hiện với tốc độ nhanh hơn.",
+      "Qui trình nghiệp vụ được thực hiện hiệu quả hơn."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 35,
+    "question": "Thuật ngữ nào sau đây liên quan đế việc mua nguyên vật liệu được sử dụng bởi tổ chức, ví dụ như nguyên vật liêu cần thiết để tạo ra sản phẩm",
+    "options": [
+      "Visual Material Planning",
+      "Procurement Process",
+      "Production Process",
+      "Fulfillment Process"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 36,
+    "question": "Quy trình nào liên quan đến việc tạo ra sản phẩm",
+    "options": [
+      "Material Planning",
+      "Procurement Process",
+      "Production Process",
+      "Lifecycle Data Management"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 37,
+    "question": "Câu nói sau đây mô tả quy trình nghiệp vụ nào: “...Sử dụng dữ liệu lịch sử và dự báo bán hàng để lên kế hoạch mua sắm nguyên vật liệu và sản xuất sản phẩm”?",
+    "options": [
+      "Material Planning",
+      "Procurement Process",
+      "Production Process",
+      "Fulfillment Process"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 38,
+    "question": "Câu nói sau đây mô tả quy trình nghiệp vụ nào: “…hỗ trợ việc thiết kế và phát triển sản phẩm từ giai đoạn ý tưởng sản phẩm ban đầu cho đến khi sản phẩm được ngừng sản xuất”",
+    "options": [
+      "Material Planning",
+      "Procurement Process",
+      "Production Process",
+      "Lifecycle Data Management"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 40,
+    "question": "Biểu đồ sau đây thể hiện qui trình",
+    "options": [
+      "Bán hàng (fulfillment/sales process)",
+      "Mua hàng (procurement/buying process)",
+      "Nhập kho (inventory process)",
+      "Sản xuất (production process)"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": [
+      "/diagrams/p12_1.jpg"
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Biểu đồ sau đây thể hiện qui trình",
+    "options": [
+      "Bán hàng (fulfillment/sales process)",
+      "Mua hàng (procurement/buying process)",
+      "Nhập kho (inventory process)",
+      "Sản xuất (production process)"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": [
+      "/diagrams/p12_2.jpg"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Biểu đồ sau đây thể hiện qui trình",
+    "options": [
+      "Bán hàng (fulfillment/sales process)",
+      "Mua hàng (procurement/buying process)",
+      "Nhập kho (inventory process)",
+      "Sản xuất (production process)"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": [
+      "/diagrams/p13_1.jpg"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Biểu đồ sau đây thể hiện qui trình",
+    "options": [
+      "Bán hàng (fulfillment/sales process)",
+      "Mua hàng (procurement/buying process)",
+      "Quản lý tài sản (Asset management process)",
+      "Sản xuất (production process)"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": [
+      "/diagrams/p13_2.jpg"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Câu nói sau đây mô tả về quy trình nghiệp vụ nào? “… liên quan đến việc lưu trữ và vận chuyển nguyên vật liệu”",
+    "options": [
+      "Business Planning",
+      "Project Management",
+      "Material Planning",
+      "Inventory and warehouse management (IWM)"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 45,
+    "question": "Bước cuối cùng của quy trình mua hàng?",
+    "options": [
+      "Invoice",
+      "Purchase Requisition",
+      "Payment",
+      "Purchase Order"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 46,
+    "question": "Bước đấu tiên của quy trình sản xuất",
+    "options": [
+      "Authorize Production",
+      "Request Production",
+      "Create Product",
+      "Receive Finished Goods"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 47,
+    "question": "… cung cấp công cụ để quản lý, lưu trữ tài liệu một cách an toàn và theo dõi các phiên bản của các tài liệu này?",
+    "options": [
+      "Document Management",
+      "Enterprise Management",
+      "Project Management",
+      "Material Planning"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 48,
+    "question": "GBI Global bán hàng đến tay khách hàng bằng cách nào?",
+    "options": [
+      "Trực tiếp tới khách hàng",
+      "Thông qua một mạng lưới các đại lý chuyên dụng",
+      "Thông qua Internet",
+      "Tất cả những điều trên X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 49,
+    "question": "Thông tin về lịch giao hàng của một sales order nằm trong",
+    "options": [
+      "Line Items",
+      "Schedule Lines",
+      "Item Conditions",
+      "Outbound delivery document"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 50,
+    "question": "Loại hình doanh nghiệp nào sau đây thể hiện đúng nhất về công ty Vinamilk",
+    "options": [
+      "Doanh nghiệp sản xuất",
+      "Doanh nghiệp thương mại",
+      "Doanh nghiệp dịch vụ",
+      "Doanh nghiệp xuất nhập khẩu"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 51,
+    "question": "Ở thời điểm hiện tại, công ty Thế Giới Di Động có quy mô doanh nghiệp thuộc loại hình",
+    "options": [
+      "Nhỏ",
+      "Vừa",
+      "Lớn",
+      "Nhỏ và vừa"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 52,
+    "question": "Công ty ABC có 100 nhân viên, kinh doanh trong lĩnh vực du lịch có doanh thu hàng năm khoảng 10 tỷ đồng. Theo bạn, công ty này có quy mô thuộc loại hình:",
+    "options": [
+      "Nhỏ & Vừa",
+      "Siêu nhỏ",
+      "Lớn",
+      "Còn tùy thuộc vào lợi nhuận hàng năm"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 53,
+    "question": "Hoạt động nghiệp vụ (Business Process) nào mà mọi loại hình doanh nghiệp đều có",
+    "options": [
+      "Hoạt động hỗ trợ khách hàng (customer services)",
+      "Hoạt động bán hàng (Sales/Fulfillment)",
+      "Hoạt động tài chính/kế toán (Financing/Accounting)",
+      "Hoạt động sản xuất (Production)"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 54,
+    "question": "Câu nói “Đến năm 2020, Công ty ABC sẽ có thương hiệu trị giá triệu đô với hệ thống chi nhánh vượt ra ngoài lãnh thổ Việt Nam” thể hiện:",
+    "options": [
+      "Mục tiêu của doanh nghiệp",
+      "Sứ mệnh của doanh nghiệp",
+      "Tầm nhìn của doanh nghiệp",
+      "Tất cả các câu trên đều đúng X"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 55,
+    "question": "Câu nói “Công ty ABC sẽ đạt được lợi nhuận ít nhất 200000 USD trong năm 2017” thể hiện:",
+    "options": [
+      "Mục tiêu của doanh nghiệp",
+      "Sứ mệnh của doanh nghiệp",
+      "Tầm nhìn của doanh nghiệp",
+      "Tất cả các câu trên đều đúng X"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 56,
+    "question": "Câu nói “Vinamilk cam kết mang đến cho cộng đồng nguồn dinh dưỡng và chất lượng cao cấp hàng đầu bằng chính sự trân trọng, tình yêu và trách nhiệm cao của mình với cuộc sống con người và xã hội” thể hiện",
+    "options": [
+      "Mục tiêu của doanh nghiệp",
+      "Sứ mệnh của doanh nghiệp",
+      "Tầm nhìn của doanh nghiệp",
+      "Tất cả các câu trên đều đúng X"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 1,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 57,
+    "question": "Sơ đồ qui trình nghiệp vụ sau đây là qui trình",
+    "options": [
+      "Bán hàng (fulfillment/sales process)",
+      "Mua hàng (procurement/buying process)",
+      "Nhập kho (inventory process)",
+      "Sản xuất (production process)"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": [
+      "/diagrams/p16_1.jpg"
+    ]
+  },
+  {
+    "id": 58,
+    "question": "Sơ đồ qui trình nghiệp vụ sau đây là qui trình",
+    "options": [
+      "Bán hàng (fulfillment/sales process)",
+      "Mua hàng (procurement/buying process)",
+      "Nhập kho (inventory process)",
+      "Sản xuất (production process)"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": [
+      "/diagrams/p17_1.png"
+    ]
+  },
+  {
+    "id": 59,
+    "question": "Cấu trúc tổ chức doanh nghiệp theo hướng phân chia thành các phòng ban/bộ phận như: mua hàng (purchasing department), bán hàng (sales department), quản lý kho (warehouse/inventory management department), tiếp thị (marketing department), công nghệ thông tin (IT department), quản lý nhân sự (human resource department), nghiên cứu & phát triển (Research & Development department), ... là mô hình tổ chức phổ biến nhất trong các doanh nghiệp. Mô hình này được gọi là:",
+    "options": [
+      "Hướng xuyên chức năng (cross functional structure)",
+      "Hướng chức năng (Functional structure)",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 60,
+    "question": "Các bước (task) của qui trình bán hàng trong SAP được thực hiện bởi nhân viên từ các phòng ban",
+    "options": [
+      "Sales & Distribution (SD)",
+      "Financial Accounting (FI)",
+      "Materials Management (MM)",
+      "Tất cả các phòng ban SD, FI và MM X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 61,
+    "question": "Vấn đề “Silo effect” trong mô hình cấu trúc tổ chức hướng chức năng (functional organizational structure) xảy ra do",
+    "options": [
+      "Nhân viên giữa các phòng ban khác nhau phối hợp công việc với nhau chưa đúng.",
+      "Nhân viên tác nghiệp chỉ tập trung hoàn tất phần việc của mình, mà không quan tâm đến bối cảnh chung của toàn bộ qui trình nghiệp vụ.",
+      "Qui trình nghiệp vụ đòi hỏi quá nhiều nhân viên tham gia, gây lãng phí nhân lực và làm tăng chi phí quản lý doanh nghiệp.",
+      "Tất cả các câu trên đều đúng. X"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 62,
+    "question": "Các mô tả sau đây nói về các nguồn lực doanh nghiệp:",
+    "options": [
+      "Vốn chủ sở hữu (Equity)",
+      "Nhân sự, các qui trình nghiệp vụ",
+      "Cơ sở hạ tầng, Cơ sở vật chất (trang thiết bị, phần cứng, phần mềm, hạ tầng viễn thông, …)",
+      "Tất cả các câu đều đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 63,
+    "question": "Thông tin về các mặt hàng được bán của một sales order nằm trong",
+    "options": [
+      "Line Items",
+      "Schedule Lines",
+      "Item Conditions",
+      "Outbound delivery document"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 64,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… refers to all of the activities involved in buying or acquiring the materials used by the organization, such as raw materials needed to make products.”",
+    "options": [
+      "Procurement process",
+      "Fulfillment process",
+      "Production process",
+      "Material planning process"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 65,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “…involves the actual creation of the products within the organization.”",
+    "options": [
+      "Procurement process",
+      "Fulfillment process",
+      "Production process",
+      "Material planning process"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 66,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “…consists of all the steps involved in selling and delivering the products to the organization’s customers.”",
+    "options": [
+      "Procurement process",
+      "Fulfillment process",
+      "Production process",
+      "Material planning process"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 67,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… uses historical data and sales forecasts to plan which materials will be procured and produced and in what quantities.”",
+    "options": [
+      "Procurement process",
+      "Fulfillment process",
+      "Production process",
+      "Material planning process"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 68,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… supports the design and development of products from the initial product idea stage through the discontinuation of the product.”",
+    "options": [
+      "Lifecycle data management process",
+      "Asset management process",
+      "Inventory and warehouse management (IWM) process",
+      "Material planning process"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 69,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… is used to store and track the materials.”",
+    "options": [
+      "Lifecycle data management process",
+      "Asset management process",
+      "Inventory and warehouse management (IWM) process",
+      "Material planning process"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 70,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… track the financial impacts of process steps with the goal of meeting legal reporting requirements.”",
+    "options": [
+      "Lifecycle data management process",
+      "Financial accounting (FI) process",
+      "Inventory and warehouse management (IWM) process",
+      "Controlling (Management) accounting (CO) process"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 71,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… focus on internal reporting to manage costs and revenues.”",
+    "options": [
+      "Lifecycle data management process",
+      "Financial accounting (FI) process",
+      "Inventory and warehouse management (IWM) process",
+      "Controlling (Management) accounting (CO) process"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 72,
+    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… consists of numerous processes related to all aspects of managing people in an organization … The processes are recruitment, hiring, training, compensation and benefits management, payroll administration…”",
+    "options": [
+      "Lifecycle data management process",
+      "Financial accounting (FI) process",
+      "Inventory and warehouse management (IWM) process",
+      "Human capital management (HCM) process"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 73,
+    "question": "Công ty GBI (Global Bike Incorporated) có các công ty con đặt tại",
+    "options": [
+      "Mỹ và Đức",
+      "Đức và Pháp",
+      "Pháp và Mỹ",
+      "Mỹ và Nga"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 74,
+    "question": "Khách hàng A có mã (customer number) là 25100, được tạo ra trong hệ thống ERP bởi nhân viên gbi-001. Dữ liệu về khách hàng này được gọi là",
+    "options": [
+      "Organization data",
+      "Master data",
+      "Transaction data",
+      "Tất cả các câu trên đều đúng X"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 75,
+    "question": "Bộ phận bán hàng (sales organization) có mã là UE00 được giao phụ trách việc bán hàng tại khu vực bán hàng (sales area) X, phụ trách bán phân khúc sản phẩm (Division channel) Y có kênh phân phối (Division channel) Z. Dữ liệu về bộ phận bán hàng UE00, cũng như X, Y, Z được gọi là",
+    "options": [
+      "Organization data",
+      "Master data",
+      "Transaction data",
+      "Tất cả các câu trên đều đúng X"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 76,
+    "question": "Qui trình bán hàng order-to-cash tạo ra các dữ liệu về: báo giá (quotation), hóa đơn gửi cho khách hàng (invoice), biên nhận thanh toán (confirmation of payment), …, các dữ liệu này được gọi là",
+    "options": [
+      "Organization data",
+      "Master data",
+      "Transaction data",
+      "Tất cả các câu trên đều đúng X"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 77,
+    "question": "Để sản xuất ra sản phẩm sữa hộp X, công ty Vinamilk cần nhập nguyên vật liệu là sữa bột Y từ nhà cung cấp Z. Vật tư Y trong SAP ERP được gọi là",
+    "options": [
+      "Raw material",
+      "Semi-finished goods",
+      "Finished goods",
+      "Trading goods"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 78,
+    "question": "Để sản xuất ra sản phẩm sữa hộp X, công ty Vinamilk cần vỏ hộp (bao bì) Y có in sẵn các nhãn hiệu. Y được một bộ phận khác của Vinamilk phụ trách sản xuất. Vật tư Y trong SAP ERP được gọi là",
+    "options": [
+      "Raw material",
+      "Semi-finished goods",
+      "Finished goods",
+      "Trading goods"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 79,
+    "question": "Vinamilk có chương trình khuyến mãi, theo đó khách hàng mua 1 thùng sữa được tặng 1 áo thun Y. Y được Vinamilk mua về từ một nhà cung cấp chuyên cung cấp mặt hàng áo thun. Vật tư Y trong SAP ERP được gọi là",
+    "options": [
+      "Raw material",
+      "Semi-finished goods",
+      "Finished goods",
+      "Trading goods"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 80,
+    "question": "Vinamilk có dây chuyền sản xuất sữa hộp X loại 220 ml, với công suất 10000 hộp/ngày. Kết thúc quý 1 năm 2017, Vinamilk còn tồn kho 100000 thùng sữa X. Vật tư X trong SAP ERP được gọi là",
+    "options": [
+      "Raw material",
+      "Semi-finished goods",
+      "Finished goods",
+      "Trading goods"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 81,
+    "question": "Qui trình bán hàng trong SAP ERP còn được gọi là",
+    "options": [
+      "Order-to-cash process",
+      "Procure-to-pay process",
+      "Make-to-stock process",
+      "Make-to-order process"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 82,
+    "question": "Qui trình bán hàng order-to-cash trong SAP ERP có sự tham gia “tích hợp” giữa các bộ phận chức năng (functional department)",
+    "options": [
+      "Sales & Distribution (SD), Financial Accounting (FI)",
+      "Sales & Distribution (SD), Human Capital Management (HCM), Project Management (PM)",
+      "Sales & Distribution (SD), Material Management (MM), Financial Accounting (FI)",
+      "Sales & Distribution (SD), Human Capital Management (HCM)"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 2,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 83,
+    "question": "Để qui trình order-to-cash bắt đầu (cụ thể là bước 6 - tạo Sales Order), doanh nghiệp bán hàng GBI có thể đã nhận được document nào ngay trước đó từ khách hàng? (chọn câu trả lời đúng nhất)",
+    "options": [
+      "Quotation",
+      "Customer Inquiry",
+      "Purchase order",
+      "Sales document"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 84,
+    "question": "Trong các qui trình nghiệp vụ, tài liệu được gọi là internal document nếu chỉ dùng để kiểm soát (và lưu hành) nội bộ, được gọi là external document nếu sẽ được gửi đi cho khách hàng hoặc nhận từ khách hàng. Tài liệu nào sau đây là internal?",
+    "options": [
+      "Customer inquiry",
+      "Quotation",
+      "Sales order",
+      "Invoice"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 85,
+    "question": "Trong các qui trình nghiệp vụ, tài liệu được gọi là internal document nếu chỉ dùng để kiểm soát (và lưu hành) nội bộ, được gọi là external document nếu sẽ được gửi đi cho khách hàng hoặc nhận từ khách hàng. Tài liệu nào sau đây là internal?",
+    "options": [
+      "Confirmation of Payment",
+      "Quotation",
+      "Packing list",
+      "Goods issue"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 86,
+    "question": "Nhóm tài liệu nào sau đây là các transaction data tạo ra từ qui trình bán hàng order-to-cash?",
+    "options": [
+      "Customer inquiry, Quotation, Sales order, Outbound delivery document, Packing list, Goods issue, Invoice, Confirmation of Payment.",
+      "Purchase requisition, Request for quotation, Quotation, Purchase order, Goods receipt, Packing list, Invoice, Confirmation of payment.",
+      "Purchase requisition, planned order, production order, goods receipt, goods issue.",
+      "Không có nhóm nào đúng. X"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 87,
+    "question": "Nhóm tài liệu nào sau đây là các transaction data tạo ra từ qui trình mua hàng procure-to-pay?",
+    "options": [
+      "Customer inquiry, Quotation, Sales order, Outbound delivery document, Packing list, Goods issue, Invoice, Confirmation of Payment.",
+      "Purchase requisition, Request for quotation, Quotation, Purchase order, Goods receipt, Packing list, Invoice, Confirmation of payment.",
+      "Purchase requisition, planned order, production order, goods receipt, goods issue.",
+      "Không có nhóm nào đúng. X"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 4,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 88,
+    "question": "Trong qui trình mua hàng procure-to-pay, khi GBI nhận được invoice từ nhà cung cấp, trước khi thực hiện thanh toán kế toán của GBI cần phải kiểm tra sự khớp nhau của các tài liệu: (gọi là qui trình kiểm tra 3 bước)",
+    "options": [
+      "Quotation, Inquiry, Invoice",
+      "Sales order, Outbound delivery document, Invoice, Confirmation of payment",
+      "Invoice, Goods receipt, confirmation of payment",
+      "Invoice, Goods receipt, Purchase order"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 4,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 89,
+    "question": "Thông tin thể hiện về lịch giao hàng trong sales order (hay standard order) được gọi là",
+    "options": [
+      "Schedule lines",
+      "Conditions",
+      "Item conditions",
+      "Document flow"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 90,
+    "question": "Thông tin thể hiện về cách thức định giá (pricing) cho các mặt hàng được bán trong sales order (hay standard order) được gọi là",
+    "options": [
+      "Schedule lines",
+      "Conditions",
+      "Item conditions",
+      "Document flow"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 91,
+    "question": "Thông tin giúp kiểm soát toàn bộ qui trình bán hàng được thể hiện ở",
+    "options": [
+      "Schedule lines",
+      "Conditions",
+      "Item conditions",
+      "Document flow"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 92,
+    "question": "Trong qui trình bán hàng, sau khi quá trình post hàng diễn ra thành công (post goods issue), outbound delivery document sẽ được chuyển qua",
+    "options": [
+      "Open items list",
+      "Billing due list",
+      "List of invoices",
+      "List of payments"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 93,
+    "question": "Quan sát một Purchase order (PO) như trong hình sau Các thông tin về Delivery Date, Shipped VIA, F.O.B. Point được gọi là:",
+    "options": [
+      "Terms of Delivery",
+      "Terms of Payment",
+      "Terms of Shipping",
+      "Terms of Billing"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": [
+      "/diagrams/p26_1.jpg"
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Quan sát một Purchase order (PO) như trong hình sau PO này là của bên mua gửi cho bên bán, trong đó bên mua là",
+    "options": [
+      "Công ty GBI",
+      "Khách hàng của GBI",
+      "Nhà cung cấp (vendor) của GBI",
+      "Đối tác của GBI"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": [
+      "/diagrams/p26_1.jpg"
+    ]
+  },
+  {
+    "id": 95,
+    "question": "Quan sát một Purchase order (PO) như trong hình sau Trước khi gửi PO này, giữa bên mua và bên bán đã thống nhất với nhau về",
+    "options": [
+      "Pricing conditions của các line items và các conditions khác",
+      "Terms of Delivery",
+      "Terms of Payment",
+      "Tất cả các câu đều đúng x"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": [
+      "/diagrams/p27_1.jpg"
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Quan sát một Purchase order (PO) như trong hình sau Theo payment terms giữa bên mua và bên bán, bên mua phải thanh toán",
+    "options": [
+      "Toàn bộ tổng giá trị hoá đơn sau khi nhận hàng 30 ngày",
+      "Toàn bộ tổng giá trị hoá đơn trong vòng 30 ngày",
+      "Toàn bộ tổng giá trị hoá đơn là $8,750",
+      "Toàn bộ tổng giá trị hoá đơn là $8,750 kèm thuế VAT 10%"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 4.0,
+    "images": [
+      "/diagrams/p28_1.jpg"
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Quan sát một Purchase order (PO) như trong hình sau Nếu trong quá trình vận chuyển hàng từ bên bán đến bên mua có sự cố xảy ra thì",
+    "options": [
+      "Bên mua chịu hoàn toàn phí tổn phát sinh vì trách nhiệm pháp lý của các mặt hàng đã thuộc về bên mua",
+      "Bên mua vẫn phải thanh toán đầy đủ hoá đơn cho bên bán",
+      "Bên bán chịu hoàn toàn phí tổn phát sinh vì trách nhiệm pháp lý của các mặt hàng chưa thuộc về bên mua",
+      "Xử lý tuỳ theo hợp đồng mua bán giữa bên mua và bên bán"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 4.0,
+    "images": [
+      "/diagrams/p29_1.jpg"
+    ]
+  },
+  {
+    "id": 98,
+    "question": "XXX là loại kế toán phục vụ cho nhà quản trị trong việc kiểm soát hoạt động bên trong doanh nghiệp và đưa ra các quyết định kinh doanh. XXX là",
+    "options": [
+      "Financial accounting (FI) X",
+      "Management accounting X",
+      "Controlling (CO) X",
+      "Câu b và c đúng X"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 99,
+    "question": "Loại kế toán nào sau đây liên quan trực tiếp đến customer",
+    "options": [
+      "General ledger accounting",
+      "Accounts receivable accounting",
+      "Accounts payable accounting",
+      "Câu b và Asset accounting c đúng"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 100,
+    "question": "Các tài khoản (account) A, B, C khi thay đổi thì giá trị thay đổi sẽ được cộng dồn vào tài khoản D. Tài khoản D được liệt kê trong sổ cái (general ledger), còn các tài khoản A, B, C thì không. Tài khoản A được gọi là",
+    "options": [
+      "Ledger account",
+      "Sub-ledger account",
+      "Financial account",
+      "Accounts receivable"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 101,
+    "question": "Các tài khoản (account) A, B, C khi thay đổi thì giá trị thay đổi sẽ được cộng dồn vào tài khoản D. Tài khoản D được liệt kê trong sổ cái (general ledger), còn các tài khoản A, B, C thì không. Tài khoản D được gọi là",
+    "options": [
+      "Ledger account",
+      "Sub-ledger account",
+      "Financial account",
+      "Accounts receivable"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 102,
+    "question": "Danh mục tất cả các tài khoản được liệt kê trong sổ cái (general ledger accounts) được gọi là",
+    "options": [
+      "Chart of accounts (COA)",
+      "Reconcilliation accounts",
+      "Balance sheet accounts",
+      "General ledger accounts"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 103,
+    "question": "Phương trình nào sau đây thể hiện sự cân bằng (balance) của các Balance sheet accounts trong FI?",
+    "options": [
+      "Equities = Liabilities + Assets",
+      "Assets = Liabilities",
+      "Assets = Liabilities + Equities",
+      "Liabilities = Equities + Assets"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 104,
+    "question": "Qui trình order-to-cash có thể bắt đầu với bước",
+    "options": [
+      "Nhập customer inquiry vào hệ thống",
+      "Tạo quotation",
+      "Tạo Sales Order",
+      "Tất cả các câu đều đúng X"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 105,
+    "question": "Thông tin về giá bán và các chính sách giảm giá, chiết khấu, thuế, phí, … của các mặt hàng của một sales order nằm trong",
+    "options": [
+      "Line Items",
+      "Schedule Lines",
+      "Item Conditions",
+      "Outbound delivery document"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 106,
+    "question": "Document nào sau đây được tạo ra để đáp ứng các Schedule Line của một Sales order?",
+    "options": [
+      "Outbound delivery document",
+      "Goods Issue",
+      "Transfer order",
+      "Packing List"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 107,
+    "question": "Khi tạo Outbound delivery document, ta phải nhập dữ liệu đầu vào là",
+    "options": [
+      "Sales order",
+      "Required delivery date của sales order",
+      "Selection date ứng với ngày trong các schedule line của sales order",
+      "Valid from & Valid to date"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 108,
+    "question": "Thao tác pick và post các mặt hàng nằm trong document",
+    "options": [
+      "Sales document",
+      "Outbound delivery document",
+      "Packing list",
+      "Goods Issue"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 109,
+    "question": "Để thực hiện thao tác pick hàng, chúng ta cần nhập các thông tin nào sau đây trước",
+    "options": [
+      "Số lượng mặt hàng sẽ được giao",
+      "Plant",
+      "Storage location",
+      "Tất cả các câu đều đúng X"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 110,
+    "question": "Khi thực hiện xong thao tác tạo Outboud delivery và pick thành công, stock status của các mặt hàng có liên quan sẽ chuyển từ stock status type là Sales order sang",
+    "options": [
+      "Unrestricted use",
+      "Schedule for delivery",
+      "Quality inspect",
+      "Sales order"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 111,
+    "question": "Sau khi post hàng thành công, document nào sau đây sẽ được tạo ra",
+    "options": [
+      "Outbound delivery document",
+      "Packing list",
+      "Goods Issue",
+      "Invoice"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 112,
+    "question": "Sau khi post hàng thành công, outbound delivery document sẽ được đưa vào",
+    "options": [
+      "List of completed outbound",
+      "Billing due list",
+      "Open (not cleared) items",
+      "Invoice list"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 113,
+    "question": "Để trình bày danh sách các Billing due list, chúng ta cần phải nhập thông tin nào sau đây trước",
+    "options": [
+      "Outbound delivery document number",
+      "Vendor number",
+      "Customer number",
+      "Invoice number"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 114,
+    "question": "Khi một invoice chưa được thanh toán, invoice này được gọi là",
+    "options": [
+      "Cleared item",
+      "Open item",
+      "Billing",
+      "Tất cả các câu đều đúng X"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 115,
+    "question": "Thông tin nào sau đây là quan trọng trong một sales order",
+    "options": [
+      "Line items & Terms of payment",
+      "Terms of delivery & Schedule lines",
+      "Terms of pricing conditions",
+      "Tất cả các câu đều đúng"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 116,
+    "question": "Stock status type nào sau đây thể hiện số lượng tồn kho và có thể được sử dụng để bán của một mặt hàng?",
+    "options": [
+      "Unrestricted use",
+      "Schedule for delivery",
+      "Quality inspect",
+      "Sales order"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 117,
+    "question": "Nhóm document nào sau đây sẽ tác động đến FI sau khi được tạo ra",
+    "options": [
+      "Inquiry, Quotation, Sales order",
+      "Goods Issue, Outbound delivery document, Invoice",
+      "Goods issue, Invoice, Customer payment",
+      "Invoice, Purchase order, customer payment"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 118,
+    "question": "Để kiểm tra lỗi của một qui trình bán hàng, ta phải kiểm tra bắt đầu từ",
+    "options": [
+      "Sales order",
+      "Document flow",
+      "Outbound delivery document",
+      "Customer Inquiry"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 119,
+    "question": "Thuật ngữ nào đại diện cho khoản tiền mà công ty thu được bằng cách bán sản phẩm và dịch vụ của mình?",
+    "options": [
+      "Liabilities",
+      "Assets",
+      "Expenses",
+      "Revenue"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 120,
+    "question": "Nhóm tài khoản nào được không được thể hiện trong bảng cân đối kế toán?",
+    "options": [
+      "Revenue",
+      "Assets",
+      "Liabilities",
+      "Equity"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 121,
+    "question": "Trong SAP ERP, Các phát biểu nào sau đây không đúng?",
+    "options": [
+      "Bút toán thực hiện trả tiền thuê tài sản cho đối tác được thực hiện thủ công trên phân hệ kế toán tài chính FI",
+      "Bút toàn giảm tồn kho, tăng chi phí giá vốn hàng bán trong quá trình bán hàng phải được kế toán thực hiện thủ công trên phân hệ kế toán tài chính FI",
+      "Bút toán tăng doanh thu, tăng phải thu người mua được hệ thống thực hiện tự động trong quy trình bán hàng",
+      "Bút toán trả tiền cho nhà cung cấp được thực hiện thủ công trên phân hệ kế toán FI"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 122,
+    "question": "Trong quy trình bán hàng, khi Goods issue document được tạo ra sẽ làm cho các tài khoản sau đây thay đổi",
+    "options": [
+      "Tài khoản kho tăng, Tài khoản công nợ khách hàng tăng",
+      "Tài khoản kho tăng, Tài khoản giá vốn hàng bán tăng",
+      "Tài khoản kho giảm, Tài khoản giá vốn hàng bán tăng",
+      "Tài khoản kho giảm, Tài khoản công nợ khách hàng giảm"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 123,
+    "question": "Phát biển nào sau đây không đúng?",
+    "options": [
+      "Kế toán phải thu phải liên quan đến khách hàng",
+      "Chi phí (Expenses) là những gì công ty nợ những người khác, bao gồm tiền nợ các nhà cung cấp và khoản vay từ các tổ chức tài chính",
+      "Kế toán phải trả không liên quan đến quá trình bán hàng",
+      "Trong kế toán phải thu, khi thực hiện, thanh toán, tài khoản ngân hàng được ghi nợ và ghi có tài khoản khách hàng tương ứng"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 124,
+    "question": "Trong quy trình bán hàng, khi invoice được tạo ra sẽ làm cho các tài khoản sau đây thay đổi",
+    "options": [
+      "Tài khoản doanh thu tăng, Tài khoản công nợ khách hàng tăng",
+      "Tài khoản doanh thu tăng, Tài khoản giá vốn hàng bán tăng",
+      "Tài khoản doanh thu giảm, Tài khoản giá vốn hàng bán giảm",
+      "Tài khoản doanh thu giảm, Tài khoản công nợ khách hàng giảm"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 125,
+    "question": "Qui trình sản xuất ở doanh nghiệp chuyên sản xuất nước ngọt như PepsiCo thuộc loại",
+    "options": [
+      "repetitive manufacturing",
+      "discrete manufacturing",
+      "process manufacturing",
+      "Không có câu nào đúng"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 126,
+    "question": "Qui trình sản xuất được kích hoạt khi trữ lượng tồn kho của mặt hàng giảm thấp hơn mức tiêu chuẩn. Đây là chiến lược sản xuất theo kiểu",
+    "options": [
+      "Make-to-order production",
+      "Make-to-stock production",
+      "Make-to-CIR production",
+      "Make-to-PIR production"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 127,
+    "question": "Loại data nào sau đây không phải là Master Data của qui trình sản xuất",
+    "options": [
+      "BOM (Bill Of Materials)",
+      "Work center",
+      "Material",
+      "Production order"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 128,
+    "question": "Trong qui trình sản xuất nào dưới đây thì BOM (Bill of Materials) còn được gọi là formula hay recipe?",
+    "options": [
+      "repetitive manufacturing",
+      "discrete manufacturing",
+      "process manufacturing",
+      "Không có câu nào đúng X"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 129,
+    "question": "BOM (Bill of Materials) của một material được định nghĩa ở mức organisation structure nào sau đây? (nghĩa là cùng một material nhưng ở khác mức thì có các BOM khác nhau)",
+    "options": [
+      "Company level",
+      "Plant level",
+      "Warehouse level",
+      "Storage Location level"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 130,
+    "question": "Loại mục (item category) nào sau đây không thể có trong BOM (Bill of Materials)?",
+    "options": [
+      "Stock item",
+      "Non-stock item",
+      "Text item",
+      "Không có câu nào đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 131,
+    "question": "Trong qui trình sản xuất discrete production, nơi mà một thao tác cụ thể góp phần sản xuất nên thành phẩm được diễn ra, đồng thời chi phí cho thao tác này được ghi nhận, được gọi là",
+    "options": [
+      "Work center",
+      "Route",
+      "Cost center",
+      "Shop floor control"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 132,
+    "question": "Để ghi nhận chi phí cho việc sản xuất, mỗi work center phải liên kết với một",
+    "options": [
+      "Controlling account",
+      "Route",
+      "Cost center",
+      "Shop floor control"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 133,
+    "question": "Hình ở trên mô tả về các dữ liệu của một",
+    "options": [
+      "Work center",
+      "Cost center",
+      "BOM",
+      "Route"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": [
+      "/diagrams/p38_1.jpg"
+    ]
+  },
+  {
+    "id": 134,
+    "question": "Trong hình ở trên, ASSY1000, INSP1000, PACK1000 là các:",
+    "options": [
+      "Work center",
+      "Cost center",
+      "Product routing",
+      "Master Data"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": [
+      "/diagrams/p38_1.jpg"
+    ]
+  },
+  {
+    "id": 135,
+    "question": "Cost center là công cụ để kiểm soát giá trị/chi phí của",
+    "options": [
+      "Financial accounting X",
+      "Controlling accounting X",
+      "Management accounting X",
+      "Câu b và c đúng X"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 136,
+    "question": "Thời gian thực hiện hoàn tất một operation tại một work center được tính toán từ các loại thời gian sau:",
+    "options": [
+      "Setup time",
+      "Processing time",
+      "Teardown time",
+      "Tất cả các lựa chọn đều đúng X"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 137,
+    "question": "Hình ở trên mô tả về một",
+    "options": [
+      "Operation",
+      "Routing",
+      "Work Center",
+      "Material"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": [
+      "/diagrams/p40_1.jpg"
+    ]
+  },
+  {
+    "id": 138,
+    "question": "Trong qui trình sản xuất, các bước từ lúc Production order được release cho đến khi thành phẩm đã được sản xuất xong và nhập kho thường được quản lý bởi hệ thống có tên gọi là",
+    "options": [
+      "ERP (Enterprise Resources Planning)",
+      "Shop Floor Control",
+      "Plant Data Collection",
+      "Work Centers"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 139,
+    "question": "Planned Order được tạo ra xuất phát từ nhu cầu của",
+    "options": [
+      "Fulfillment",
+      "Materials Planning",
+      "Project systems",
+      "Tất cả các lựa chọn đều đúng X"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 140,
+    "question": "Trong qui trình sản xuất, tiếp theo bước Release Production Order sẽ phải là bước",
+    "options": [
+      "Authorize (phê duyệt) production order",
+      "Nguyên vật liệu cần để sản xuất được làm thủ tục xuất kho (goods issue)",
+      "Confirmation",
+      "Cost Settle"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 141,
+    "question": "Trong qui trình sản xuất, tiếp theo bước Confirmation sẽ phải là bước",
+    "options": [
+      "Cost Settle",
+      "Nguyên vật liệu cần để sản xuất được làm thủ tục xuất kho (goods issue)",
+      "Thành phẩm (finished goods) được làm thủ tục nhập kho (goods receipt)",
+      "Request for Production"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 142,
+    "question": "Các master data nào sau đây không được sử dụng trong qui trình sản xuất",
+    "options": [
+      "PRT (Production Resource Tools)",
+      "Material",
+      "Work Center",
+      "Không có lựa chọn nào đúng"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 143,
+    "question": "Planned order không thể được chuyển thành",
+    "options": [
+      "Sales order",
+      "Purchasing order",
+      "Production order",
+      "Không có lựa chọn nào đúng X"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 144,
+    "question": "Document nào sau đây được tạo ra trong qui trình sản xuất",
+    "options": [
+      "Planned order",
+      "Production order",
+      "Material documents",
+      "Tất cả lựa chọn đều đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 145,
+    "question": "Document nào sau đây không được tạo ra trong qui trình sản xuất",
+    "options": [
+      "Financial accounting (FI) documents",
+      "Controlling accounting (CO) documents",
+      "Material documents",
+      "Không có lựa chọn nào đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 146,
+    "question": "",
+    "options": [
+      "Authorize (phê duyệt) production order",
+      "Nguyên vật liệu cần để sản xuất được làm thủ tục xuất kho (goods issue)",
+      "Confirmation",
+      "Cost Settle"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 147,
+    "question": "Loại data nào sau đây là transaction data được tạo ra trong qui trình sản xuất",
+    "options": [
+      "Finished goods",
+      "Các routing, work center và cost center",
+      "Các documents như planned order, accounting documents, material documents",
+      "Materials"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 4.0,
+    "images": []
+  },
+  {
+    "id": 148,
+    "question": "Sau khi được production manager phê duyệt (authorize), production order sẽ được",
+    "options": [
+      "Released",
+      "Chuyển hóa thành planned order",
+      "Confirmation",
+      "Cost settle"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 149,
+    "question": "Trong qui trình sản xuất, kết xuất (outcome) của bước Request Production sẽ là",
+    "options": [
+      "Production order",
+      "Purchasing order",
+      "Planned order",
+      "Procure order"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 150,
+    "question": "Planned order có ý nghĩa tương tự như transaction document nào sau đây trong qui trình mua vật tư?",
+    "options": [
+      "Request for quotation",
+      "Purchase requisition",
+      "Purchase order",
+      "Quotation"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 151,
+    "question": "Hình ở trên mô tả về bước nào trong qui trình sản xuất ?",
+    "options": [
+      "Request for production",
+      "Production",
+      "Manufacturing",
+      "Material Requirement Planning (MRP)"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": [
+      "/diagrams/p43_1.jpg"
+    ]
+  },
+  {
+    "id": 152,
+    "question": "Master data nào sau đây không được sử dụng trong một Planned order",
+    "options": [
+      "Materials",
+      "Bill Of Materials (BOM)",
+      "Routings",
+      "Không có lựa chọn nào đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 153,
+    "question": "Document nào sau đây không được tạo ra trong bước Request Production",
+    "options": [
+      "Production order",
+      "Financial accounting (FI) documents",
+      "Controlling accounting (CO) documents",
+      "Tất cả lựa chọn đều đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 2.0,
+    "images": []
+  },
+  {
+    "id": 154,
+    "question": "Trong qui trình sản xuất, transaction document nào có thể được tạo ra sau bước Authorize Production?",
+    "options": [
+      "Planned order",
+      "Controlling document",
+      "Production order",
+      "Goods Issue"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 155,
+    "question": "Trong qui trình sản xuất, bước Authorize production sẽ xem xét các document nào?",
+    "options": [
+      "Planned order",
+      "Controlling document",
+      "Production order",
+      "Goods Issue"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 156,
+    "question": "Production order có thể được tạo ra mà không cần phải tạo (/refer) từ planned order trước đó. Phát biểu này đúng hay sai?",
+    "options": [
+      "Đúng X",
+      "Sai X",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 157,
+    "question": "Hình ở trên mô tả về bước nào trong qui trình sản xuất ?",
+    "options": [
+      "Request for production",
+      "Authorize production",
+      "Production",
+      "Cost settle"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": [
+      "/diagrams/p44_1.jpg"
+    ]
+  },
+  {
+    "id": 158,
+    "question": "Hình ở trên mô tả về",
+    "options": [
+      "Purchase requisition",
+      "Purchase order",
+      "Planned order",
+      "Production order"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p45_1.jpg"
+    ]
+  },
+  {
+    "id": 159,
+    "question": "Hình ở trên mô tả về",
+    "options": [
+      "Purchase requisition",
+      "Purchase order",
+      "Planned order",
+      "Production order"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 4,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p46_1.jpg"
+    ]
+  },
+  {
+    "id": 160,
+    "question": "Để biết được quá trình thực hiện sản xuất (manufacturing) đang ở giai đoạn nào (cụ thể là production order đã released chưa? Đã được confirm chưa? Thành phẩm đã nhập kho chưa? …), ta cần phải kiểm tra",
+    "options": [
+      "Planned order tạo ra lúc đầu",
+      "Status của Production order, qua đó status = CRTD cho biết Production order chỉ mới được tạo ra, status = PREL cho biết một phần của Production order đã được released, status = REL cho biết toàn bộ Production order đã được released, status = PCNF cho biết đã sản xuất xong một phần, …",
+      "Production order record history",
+      "Production settle documents"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 161,
+    "question": "Hình ở trên mô tả về cấu trúc của",
+    "options": [
+      "Purchase order",
+      "Planned order",
+      "Production order",
+      "Procure order"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p47_1.jpg"
+    ]
+  },
+  {
+    "id": 162,
+    "question": "Nơi mà các thao tác sản xuất được diễn ra gọi là",
+    "options": [
+      "Plant",
+      "Storage location",
+      "Work place",
+      "Shop floor"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 163,
+    "question": "Thao tác ghi nhận số lượng thành phẩm đã được sản xuất thành công gọi là thao tác",
+    "options": [
+      "Confirmation",
+      "Settled",
+      "Goods receipt",
+      "Order closing"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 164,
+    "question": "Phát biểu nào sau đây là sai",
+    "options": [
+      "Một planned order có thể được chuyển hóa (convert) thành một production order",
+      "Một planned order có thể được chuyển hóa (convert) thành nhiều production order",
+      "Nhiều planned order có thể được chuyển hóa (convert) thành một production order",
+      "Không có lựa chọn nào sai"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 165,
+    "question": "Các công việc nào sau đây có thể là outcome của bước tạo Production order",
+    "options": [
+      "Availability check",
+      "Preliminary costing",
+      "Purchase requisitions generating",
+      "Tất cả các lựa chọn đều đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 166,
+    "question": "Các công việc nào sau đây có thể là outcome của bước tạo Production order",
+    "options": [
+      "Availability check",
+      "Scheduling",
+      "Reservations",
+      "Tất cả các lựa chọn đều đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 167,
+    "question": "Thao tác availability check được thực hiện khi tạo production order nhằm",
+    "options": [
+      "Đảm bảo production order có thể thực hiện được",
+      "Kiểm tra nguyên vật liệu có đáp ứng được cho việc sản xuất",
+      "Kiểm tra nguyên vật liệu, PRT (Production Resource Tools), năng lực (capacity) có đáp ứng được cho việc sản xuất",
+      "Kiểm tra tính khả thi của dây chuyền sản xuất"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 168,
+    "question": "Việc tạo các purchase requisition được tự động thực hiện khi tạo production order là do trong các vật tư cần dùng cho sản xuất có các vật tư thuộc loại",
+    "options": [
+      "Non-stock item",
+      "Stock item",
+      "Text item",
+      "Document item"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 169,
+    "question": "Việc phải theo dõi các chi phí liên quan đến production order (chi phí nguyên vật liệu dùng để sản xuất, chi phí nhân công, …), khiến production order có vai trò như một",
+    "options": [
+      "Cost Object",
+      "Cost Center",
+      "Purchase order",
+      "Account assignment document"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 170,
+    "question": "Trong routing sản xuất ra sản phẩm A, có một vật tư (component) cần được gia công bởi một công ty khác (sơn tĩnh điện chẳng hạn, và vật tư này sau khi được gia công sẽ được sử dụng để sản xuất ra A). Khi đó, việc tạo production order để sản xuất A sẽ tự động tạo ra",
+    "options": [
+      "Availability check",
+      "Purchase order",
+      "Purchase requisition",
+      "Requirement order"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 171,
+    "question": "Khi tạo production order, thao tác preliminary costing sẽ tự động được thực hiện, thao tác này xác định giá trị ban đầu của production order dựa vào",
+    "options": [
+      "Giá trị các vật tư được sử dụng để sản xuất X",
+      "Chi phí sản xuất được mô tả trong routing của sản phẩm sẽ được sản xuất X",
+      "Accounting assignment X",
+      "Lựa chọn a và b đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 172,
+    "question": "Hình ở trên mô tả về thao tác",
+    "options": [
+      "Preliminary costing",
+      "Production costing",
+      "Cost Settling",
+      "Conditional costing"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p49_1.jpg"
+    ]
+  },
+  {
+    "id": 173,
+    "question": "Nếu một production order được tạo ra nhưng chưa release thì thao tác nào sau đây không thể thực hiện được",
+    "options": [
+      "Goods movement",
+      "Confirmation",
+      "Settle",
+      "Tất cả lựa chọn đều đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 174,
+    "question": "Trong qui trình sản xuất, hình trên mô tả về bước",
+    "options": [
+      "Material planning.",
+      "Goods issue",
+      "Goods receipt",
+      "Material reservation"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p50_1.jpg"
+    ]
+  },
+  {
+    "id": 175,
+    "question": "Trong qui trình sản xuất, hình trên thể hiện các dữ liệu của document nào sau đây.",
+    "options": [
+      "Production order",
+      "Material master",
+      "Goods Issue",
+      "Material Reservation"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p51_1.jpg"
+    ]
+  },
+  {
+    "id": 176,
+    "question": "Trong qui trình sản xuất, Backflushing là thuật ngữ nói về việc",
+    "options": [
+      "Production order sẽ được tự động release khi được tạo ra (đã nhập đủ thông tin)",
+      "Thao tác goods issue được tự động kích hoạt khi production order được release để chuẩn bị nguyên vật liệu cho sản xuất",
+      "Thao tác goods issue được tự động kích hoạt khi production order được confirm",
+      "Production order sẽ được tự động confirm khi được tạo ra (đã nhập đủ thông tin)"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 4,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 177,
+    "question": "Trong qui trình sản xuất, bước nào sau đây có outcome phức tạp nhất (tác động nhiều nhất đến hệ thống ERP)",
+    "options": [
+      "Production order authorize",
+      "Goods issue",
+      "Request of Production",
+      "Confirmation"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 4,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 178,
+    "question": "Trong qui trình sản xuất, khi goods issue được thực hiện, cặp tài khoản nào sau đây thay đổi như mô tả",
+    "options": [
+      "Tài khoản kho ghi credit, Tài khoản Raw Material Consumption expense ghi debit",
+      "Tài khoản kho ghi debit, Tài khoản Raw Material Consumption expense ghi credit",
+      "Tài khoản kho thành phẩm ghi credit, Tài khoản kho nguyên vật liệu ghi debit",
+      "Tài khoản kho thành phẩm ghi debit, Tài khoản kho nguyên vật liệu ghi credit"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 179,
+    "question": "Hình trên mô tả tác động của bước nào trong qui trình sản xuất đến FI?",
+    "options": [
+      "Production order được confirm (sản xuất xong)",
+      "Production order được định giá sau khi sản xuất xong",
+      "Goods Issue",
+      "Goods Receipt"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p53_1.jpg"
+    ]
+  },
+  {
+    "id": 180,
+    "question": "Sau khi việc sản xuất đã hoàn tất (các thành phẩm vừa được tạo ra), nhân viên có liên quan phải thực hiện ngay thao tác",
+    "options": [
+      "Cost settle",
+      "Confirmation",
+      "Goods receipt",
+      "Production release"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 181,
+    "question": "Các data được mô tả ở trên là data của bước nào trong qui trình sản xuất ?",
+    "options": [
+      "Production release",
+      "Production in process",
+      "Confirmation",
+      "Goods receipt: Nhập thành phẩm đã sản xuất xong về kho"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p54_1.jpg"
+    ]
+  },
+  {
+    "id": 182,
+    "question": "Trong qui trình sản xuất, chi phí sản xuất cuối cùng (giá trị của production order) được tính từ chi phí nhân công và chi phí nguyên vật liệu, trong đó chi phí nhân công được xác định tại các",
+    "options": [
+      "Cost Center",
+      "Cost Center gắn với Work Center",
+      "Cost Center gắn với Routing",
+      "Routing"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 183,
+    "question": "Hình trên thể hiện sự quản lý về mặt kế toán (quản trị) sau khi bước confirmation được thực thi. Qua đó,",
+    "options": [
+      "Chi phí nhân công (labor) được ghi có (debit) vào production order và ghi nợ (credit) vào các cost center của các work center.",
+      "Chi phí nhân công (labor) được ghi nợ (credit) vào production order và ghi có (debit) vào các cost center của các work center.",
+      "Chi phí nhân công (labor) được ghi có (debit) vào production order và ghi có (debit) vào các cost center của các work center.",
+      "Chi phí nhân công (labor) được ghi nợ (credit) vào production order và ghi nợ (credit) vào các cost center của các work center."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p55_1.jpg"
+    ]
+  },
+  {
+    "id": 184,
+    "question": "Trong qui trình sản xuất, sau khi production order đã được confirm (fully hoặc partial), bước nào sau đây phải được thực hiện ngay sau đó",
+    "options": [
+      "Release",
+      "Goods Receipt",
+      "Cost Settle",
+      "Goods Issue"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 185,
+    "question": "Trong qui trình sản xuất, hình ở trên thể hiện nội dung của bước",
+    "options": [
+      "Production",
+      "Confirmation",
+      "Cost settle",
+      "Goods Receipt"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p56_1.jpg"
+    ]
+  },
+  {
+    "id": 186,
+    "question": "Khi thành phẩm (finished goods) đã được nhập kho (goods receip), các tài khoản nào sau đây thay đổi",
+    "options": [
+      "Tài khoản kho (inventory account) ghi có (debit), Tài khoản manufacturing output settlement account (còn gọi là cost of goods manufactured account) ghi nợ (credit).",
+      "Tài khoản kho (inventory account) ghi nợ (credit), Tài khoản manufacturing output settlement account (còn gọi là cost of goods manufactured account) ghi có (debit).",
+      "Tài khoản kho (inventory account) ghi có (debit), Tài khoản Production order ghi nợ (credit).",
+      "Tài khoản kho (inventory account) ghi nợ (credit), Tài khoản Production order ghi có (debit)."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 187,
+    "question": "Hình trên thể hiện tác động đến kế toán tài chính (FI) của bước nào sau đây trong qui trình sản xuất ?",
+    "options": [
+      "Goods receipt",
+      "Confirmation",
+      "Cost settling",
+      "Goods issue"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 4,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p57_1.jpg"
+    ]
+  },
+  {
+    "id": 188,
+    "question": "Hình trên thể hiện tác động đến kế toán quản trị (Controlling accounting) của bước nào sau đây trong qui trình sản xuất ?",
+    "options": [
+      "Goods receipt",
+      "Confirmation",
+      "Cost settling",
+      "Goods issue"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 4,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p58_1.jpg"
+    ]
+  },
+  {
+    "id": 189,
+    "question": "Trong qui trình sản xuất, sau khi thực hiện bước goods receipt, status (trạng thái) của production order sẽ ghi nhận",
+    "options": [
+      "Released",
+      "Confirmed",
+      "Approved",
+      "Delivered hay partially delivered"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 190,
+    "question": "Trong qui trình sản xuất, các loại chi phí như chi phí bảo dưỡng nhà xưởng, dây chuyền sản xuất, lương nhân viên quản lý, … được gọi là … vì các chi phí này không được tính trực tiếp vào cho từng production order cụ thể.",
+    "options": [
+      "Cost Objects",
+      "Direct costs",
+      "Indirect costs, hay còn gọi là overhead costs",
+      "Cost Centers"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 191,
+    "question": "Work-In-Process (WIP) inventory account là tài khoản dùng để ghi nhận",
+    "options": [
+      "Giá trị của nguyên vật liệu đang được dùng để sản xuất",
+      "Giá trị của thành phẩm đã được sản xuất nhưng chưa nhập kho",
+      "Giá trị của thành phẩm đang được sản xuất",
+      "Giá trị của nguyên vật liệu sẽ dùng để sản xuất"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 192,
+    "question": "Bước cuối cùng trong qui trình sản xuất là bước",
+    "options": [
+      "Cost settle",
+      "Confirmation",
+      "Completion",
+      "Goods receipt"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 193,
+    "question": "Production order sẽ có status (trạng thái) là Closed (CLSD) nếu các bước nào sau đây đã được thực hiện",
+    "options": [
+      "Released & Confirmed",
+      "Confirmed & Completed",
+      "Completed & Settled",
+      "Completed"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 194,
+    "question": "Trước khi ở trạng thái Closed (CLSD), production phải ở trạng thái nào sau đây trước",
+    "options": [
+      "TECO",
+      "CRTD",
+      "PREL",
+      "PDLV"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 4,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 195,
+    "question": "Hình trên thể hiện kết quả của bước",
+    "options": [
+      "Forecast",
+      "SOP (Sales and Operations Plan)",
+      "MPS (Master Product Schedule)",
+      "MRP (Materials Requirement Planning)"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p60_1.png"
+    ]
+  },
+  {
+    "id": 196,
+    "question": "Cũng trong hình ở câu trên, các con số ở dòng Stock level âm & giảm dần là vì 195",
+    "options": [
+      "Đã có kế hoạch sản xuất nhưng chưa có kế hoạch bán hàng tương ứng",
+      "Đã có kế hoạch bán hàng nhưng chưa có kế hoạch sản xuất",
+      "Đã có kế hoạch sản xuất nhưng chưa có kế hoạch lưu trữ hàng tồn kho",
+      "Tất cả các lựa chọn đều đúng"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p60_1.png"
+    ]
+  },
+  {
+    "id": 197,
+    "question": "Sau khi thực hiện SOP (Sales and Operations Plan), hệ thống ERP đã có được các planning data về",
+    "options": [
+      "Sales plan",
+      "Production plan",
+      "Stock level plan & target days’ supply",
+      "Tất cả các lựa chọn đếu đúng X"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p60_1.png"
+    ]
+  },
+  {
+    "id": 198,
+    "question": "Quá trình chuyển data từ SOP (Sales and Operations Plan) sang Demand Management sẽ tạo ra các",
+    "options": [
+      "PIR (Planned Independent Requirements)",
+      "CIR (Customer Independent Requirements)",
+      "Planned order",
+      "Production planning data"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 199,
+    "question": "Hình trên thể hiện",
+    "options": [
+      "CIR (Customer Independent Requirements) của các vật tư DXTR1000, DXTR2000, DXTR3000",
+      "PIR (Planned Independent Requirements) của các vật tư DXTR1000, DXTR2000, DXTR3000",
+      "Production planned của các vật tư DXTR1000, DXTR2000, DXTR3000",
+      "SOP (Sales & Operations Planning) của các vật tư DXTR1000, DXTR2000, DXTR3000"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p61_1.jpg"
+    ]
+  },
+  {
+    "id": 200,
+    "question": "Quá trình thực hiện MPS/MRP sẽ tạo ra các",
+    "options": [
+      "CIR (Customer Independent Requirements)",
+      "PIR (Planned Independent Requirements)",
+      "Planned order",
+      "Production order"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": [
+      "/diagrams/p61_1.jpg"
+    ]
+  },
+  {
+    "id": 201,
+    "question": "Để kiểm tra hàng tồn kho tại thời điểm hiện tại, ta chỉ cần sử dụng T-Code",
+    "options": [
+      "MMBE",
+      "MD04",
+      "MM03",
+      "VL01N"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 202,
+    "question": "Để kiểm tra hàng tồn kho tại một thời điểm trong tương lai, ta sử dụng T-Code",
+    "options": [
+      "MMBE",
+      "MD04",
+      "MM03",
+      "VL01N"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 203,
+    "question": "Để tạo một sales order mới, ta sử dụng T-Code",
+    "options": [
+      "VD01",
+      "VA01",
+      "MM01",
+      "VL01N"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 204,
+    "question": "Để tạo một khách hàng mới, ta sử dụng T-Code",
+    "options": [
+      "VD01",
+      "VA01",
+      "MM01",
+      "VL01N"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 205,
+    "question": "Để tạo một vật tư mới, ta sử dụng T-Code",
+    "options": [
+      "VD01",
+      "VA01",
+      "MM01",
+      "VL01N"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 206,
+    "question": "Để tạo một outbound delivery document mới, ta sử dụng T-Code",
+    "options": [
+      "VD01",
+      "VA01",
+      "MM01",
+      "VL01N"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 207,
+    "question": "Để tạo một customer inquiry mới, ta sử dụng T-Code",
+    "options": [
+      "VA01",
+      "VA11",
+      "VA21",
+      "VD01"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 208,
+    "question": "Để tạo một Quotation mới, ta sử dụng T-Code",
+    "options": [
+      "VA01",
+      "VA11",
+      "VA21",
+      "VD01"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 209,
+    "question": "Ba bước cuối cùng của quy trình material planning theo trình tự là:",
+    "options": [
+      "Sales and operations planning, Disaggregation, Materials requirements planning.",
+      "Sales and operations planning, Demand management, Disaggregation.",
+      "Disaggregation, Demand management, Materials requirements planning.",
+      "Disaggregation, Demand management, Sales and operations planning."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 210,
+    "question": "Cho biết phát biểu này sau đây là chính xác nhất khi đề cập đến rough-cut plan",
+    "options": [
+      "The planning is usually at a high level and is not very precise.",
+      "The planning is usually at a highly aggregated level and is not very precise.",
+      "The planning is usually at a high level and is very precise.",
+      "The planning is usually at a highly aggregated level and is very precise."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 211,
+    "question": "Trong các yếu tố của bước SOP, Data bao gồm:",
+    "options": [
+      "Organizational data, Master data, Transaction data, Events affecting demand, Sales plan",
+      "Organizational data, Master data, Transaction data, User input, Production plan",
+      "Organizational data, Master data, Transaction data, Events affecting demand, Production plan",
+      "Organizational data, Master data, Transaction data, User input, Sales plan"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 212,
+    "question": "Các hoạt động theo trình tự Locate materials, Prepare shipment, Ship to customer thuộc về quy trình:",
+    "options": [
+      "Procurement",
+      "Production",
+      "Material Planning",
+      "Fulfillment"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 213,
+    "question": "Các hoạt động theo trình tự Request materials, Locate materials, Issue materials thuộc về quy trình:",
+    "options": [
+      "Procurement",
+      "Production",
+      "Material Planning",
+      "Fulfillment"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 214,
+    "question": "Liên quan đến dữ liệu trong bước SOP, hãy cho biết User input bao gồm những thông tin nào?",
+    "options": [
+      "Verify data, Sales plan, Planning assumptions and parameters",
+      "Verify data, Sales plan, Historical sales data",
+      "Sales plan, Planning assumptions and parameters, Distribution channel",
+      "Verify data, Historical sales data, Planning assumptions and parameters"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 215,
+    "question": "Liên quan đến dữ liệu trong bước SOP, hãy cho biết Organizational data bao gồm những thông tin nào?",
+    "options": [
+      "Sales organization, Distribution channel, Profitability analysis",
+      "Sales organization, Distribution channel, Plant",
+      "Sales organization, Distribution channel, Product groups",
+      "Sales organization, Distribution channel, Sales plan"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 216,
+    "question": "Phát biểu nào sau đây SAI về Scheduling Times",
+    "options": [
+      "Interoperation time is the time required to move materials from one work center to another.",
+      "In-house production time is the time needed to produce the material in house.",
+      "Planned delivery time is the time needed to obtain the material if it is externally procured.",
+      "Setup time is the time required to complete operations in the work centers."
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 217,
+    "question": "Phát hiện một phát biểu SAI trong các phát biểu sau:",
+    "options": [
+      "Although the accounts in a COA can be used by more than one company, each company uses the account in different ways.",
+      "GBI has created a custom COA - GL00 - which it uses as the operative COA for all the companies in its enterprise.",
+      "The first data element in the COA segment is the account group, which groups together accounts with similar characteristics.",
+      "The general ledger is an instantiation of the COA for a particular company and can include some or all of the accounts in the COA."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 218,
+    "question": "Tìm phát biểu ĐÚNG khi đề cập đến thông tin thuộc về COA segment(client):",
+    "options": [
+      "Long text, Field status group, Balance sheet or income statement account",
+      "Account group, Short text, Balance sheet or income statement account",
+      "Account number, Short text, Line item display.",
+      "Account group, Short text, Line item display."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 219,
+    "question": "Cho biết phát biểu ĐÚNG khi đề cập đến thông tin thuộc về Company code segment",
+    "options": [
+      "Field status group, Tax related data, Account currency",
+      "Field status group, Account group, Reconciliation account",
+      "Tax related data, Account currency, Short text",
+      "Tax related data, Account currency, Long text"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 220,
+    "question": "Cho biết thông tin ĐÚNG khi đề cập đến Liquid assets:",
+    "options": [
+      "Receivables, Inventory - Raw materials, Land",
+      "Prepaid expenses, Cash/Bank, Payables",
+      "Loans, Building, Prepaid expenses",
+      "Receivables, Cash/Bank, Prepaid expenses"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 221,
+    "question": "Phát biểu nào sau đây SAI:",
+    "options": [
+      "Owner’s equity refers to the owner’s share of the company’s assets.",
+      "Liabilities are what the company owns, such as cash, inventory of materials, land, buildings, and money owed to the company by its customers (receivables).",
+      "Revenues are the monies the company earns by selling its products and services",
+      "Expenses are the costs associated with creating and selling those products and services."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 222,
+    "question": "Xác định phát biểu ĐÚNG khi đề cập đến Master Data:",
+    "options": [
+      "The general ledger includes many accounts that companies use to record accounting data.",
+      "There are two types of charts of accounts: operative COA, country-specific COA",
+      "COA account data include a COA or client segment.",
+      "A chart of accounts is a list of accounts that can be included in a general ledger."
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 223,
+    "question": "Xác định phát biểu SAI khi đề cập đến Client-Server Architecture",
+    "options": [
+      "Much of the work you do on the Internet uses a three-tier architecture.",
+      "Desktop applications consist of three layers: presentation layer, application layer, and data layer.",
+      "Desktop applications consist of three layers. These layers are contained in various systems.",
+      "Through your browser, you connect to many systems that provide a variety of capabilities."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 224,
+    "question": "Xác định phát biểu SAI khi đề cập đến Service-Oritented Architecture",
+    "options": [
+      "Client-server systems are technical capabilities that allow systems to connect with one another through standardized interfaces.",
+      "By using Web services, companies could now integrate multiple client-server applications and create enterprise mash-ups, or composite applications.",
+      "By using SOA to integrate and expose the business processes and data inside an ES, companies can now create new composite applications quickly and inexpensively.",
+      "SOA enables companies to build composite applications on top of their existing three-tier client-server applications without changing the underlying applications."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 225,
+    "question": "Xác định phát biểu SAI khi đề cập đến ERP:",
+    "options": [
+      "The collection of these inter-company systems and the underlying intracompany ERP system is called an application suite.",
+      "Product lifecycle management (PLM) systems help companies administer the processes of research, design, and product management.",
+      "Customer relationship management (CRM) systems connect a company’s ERP system to those of its customers.",
+      "ERP systems provide companies with capabilities to manage marketing, sales, and customer service."
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 226,
+    "question": "Trong ES application suite, chuỗi kết nối trực tiếp nào đúng trong các chuỗi kết nối sau:",
+    "options": [
+      "PLM → SCM → CRM → ERP",
+      "SRM → CRM → SCM → ERP",
+      "PLM → ERP → CRM → SCM",
+      "ERP → PLM → SCM → SRM"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 227,
+    "question": "Tìm phát biểu SAI trong các phát biểu liên quan đến Data In Enterprise System",
+    "options": [
+      "Data in an ERP system are used to represent the logical system.",
+      "There are three types of data in an ERP system: organizational data, master data, and transaction data.",
+      "Organizational data are used to represent the structure of an enterprise.",
+      "There are 3 organizational data elements including client, company code, and plant."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 228,
+    "question": "Phát biểu nào ĐÚNG trong các phát biểu sau",
+    "options": [
+      "A client is the second organizational level in SAP ERP.",
+      "Accounting statements required for legal reporting purposes are maintained at the company code level.",
+      "A client can have multiple company codes, but a company code must belong to only one client.",
+      "GBI operates six plants for the manufacture and storage of bicycles and accessories"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 229,
+    "question": "Các chức năng \"Production planning is carried out\"; \"Service or maintenance is performed\"; \"Products and services are created\" thuộc về thành phần tổ chức nào?",
+    "options": [
+      "Client",
+      "Plant",
+      "Company code",
+      "Không thuộc 3 thành phần tổ chức trên."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 230,
+    "question": "Xác định phát biểu SAI trong các phát biểu sau:",
+    "options": [
+      "The most commonly used master data in an organization is the material master.",
+      "The procurement process buys materials, the production process makes materials, and the fulfillment process sells materials.",
+      "The production process utilizes data concerning product availability and shipping conditions",
+      "To manage these data, the material master groups them into different categories or views"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 231,
+    "question": "Phát biểu \"HALB are typically produced in-house from other materials (e.g., raw materials) and are used in the production of a finished good.\" thuộc về:",
+    "options": [
+      "Raw materials",
+      "Trading goods",
+      "Semifinished goods",
+      "Finished goods"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 232,
+    "question": "Dữ liệu liên quan đến Customer, Vendor, Material thuộc về loại dữ liệu nào?",
+    "options": [
+      "Master data",
+      "Org data",
+      "Situational data",
+      "Không thuộc 3 loại dữ liệu trên"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 233,
+    "question": "Dữ liệu liên quan đến Plant, Client thuộc về loại dữ liệu nào?",
+    "options": [
+      "Situational data",
+      "Org data",
+      "Master data",
+      "Không thuộc 3 loại dữ liệu trên"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 234,
+    "question": "Phát biểu nào sau đây SAI",
+    "options": [
+      "Documents typically consist of two sections, a header section and a detail or line item section.",
+      "FI and CO documents record the financial impact of process steps.",
+      "Controlling [CO] documents record materials movements.",
+      "The top part of the document is the header."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 235,
+    "question": "SAP ERP có bao nhiêu chức năng báo cáo?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 236,
+    "question": "Để phân tích chi tiết dữ liệu, SAP ERP sử dụng hệ thống nào?",
+    "options": [
+      "OLTP",
+      "OLAP",
+      "OLTP và OLAP",
+      "Một hệ thống khác với OLTP và OLAP"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 237,
+    "question": "Để lưu trữ chi tiết dữ liệu transaction, SAP ERP sử dụng hệ thống nào?",
+    "options": [
+      "OLTP",
+      "OLAP",
+      "OLTP và OLAP",
+      "Một hệ thống khác với OLTP và OLAP"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 238,
+    "question": "Phát biểu \"GBI simply purchases the helmets from a supplier and resells them to its customers.\" đề cập đến kiểu material nào?",
+    "options": [
+      "Finished goods",
+      "Trading goods",
+      "Raw materials",
+      "Semifinished goods."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 239,
+    "question": "\"Tube, Seat kit, Frame, Handle bar\" thuộc kiểu material nào?",
+    "options": [
+      "Finished goods",
+      "Trading goods",
+      "Raw materials",
+      "Semifinished goods."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 240,
+    "question": "\"Knee pads, Repair kit, Air pump\" thuộc kiểu material nào?",
+    "options": [
+      "Finished goods",
+      "Raw materials",
+      "Semifinished goods.",
+      "Trading goods"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 241,
+    "question": "Xác định phát biểu SAI trong các phát biểu sau:",
+    "options": [
+      "Work lists display lists of master data and documents that are generated during the execution of a process.",
+      "A picking due list identifies all customer orders that must be prepared for delivery so that they can be shipped in a timely manner.",
+      "The resulting work list shows three orders that must be picked to ensure that they will be delivered on time.",
+      "Picking is the first step in preparing a shipment."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 242,
+    "question": "Chức năng nào có thể được dùng để tạo lại báo cáo cho lần sau:",
+    "options": [
+      "Create subtotals",
+      "Modified layout",
+      "Select detail",
+      "Total values"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 243,
+    "question": "Phát biểu nào sau đây không chính xác khi đề cập đến Information Systems?",
+    "options": [
+      "Flexible analysis allows users to define the content and format of the analysis.",
+      "Standard analysis provides predefined analytics for data in standard information structures.",
+      "The OLTP component of SAP ERP offers reporting via information systems, based on aggregated data in information structures.",
+      "There are two types of information structures—standard and user-defined."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 244,
+    "question": "Phát biểu nào sau đây SAI khi đề cập đến Business intelligence?",
+    "options": [
+      "Hệ thống SAP BW được thiết kế và tối ưu hóa để xử lý số lượng lớn dữ liệu.",
+      "Môi trường OLAP của SAP ERP không thể thực hiện các khả năng phân tích mạnh cần thiết cho kinh doanh thông minh.",
+      "Business intelligence (BI) thu thập và phân tích dữ liệu từ nhiều nguồn khác nhau.",
+      "SAP BW là một hệ thống online."
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 245,
+    "question": "Trình tự nào sau đây là không hợp lý khi đề cập đến quy trình Procurement?",
+    "options": [
+      "Create purchase requisition → Create and send purchase order → Receive materials",
+      "Create and send purchase order → Receive invoice → Receive materials",
+      "Create and send purchase order → Receive materials → Receive invoice",
+      "Receive materials → Receive invoice → Send payment"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 246,
+    "question": "Quy trình procurement được xem như là quy trình:",
+    "options": [
+      "payment-to-purchase",
+      "purchasing-to-pay",
+      "requisition-to-pay",
+      "requisition-to-purchase"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 247,
+    "question": "Trong Organizational Data, dữ liêu bổ sung liên quan đến mua hàng là:",
+    "options": [
+      "purchasing locations, purchasing group, purchasing organization",
+      "purchasing group, purchasing organization, storage locations",
+      "purchasing locations, purchasing group, storage organization",
+      "storage organization, storage locations, purchasing group"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 4,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 248,
+    "question": "Phát biểu nào sau đây là đúng nhất",
+    "options": [
+      "A plant can have multiple storage locations, each of which is designated for different purposes.",
+      "A plant can have multiple purchasing locations, each of which is designated for different purposes.",
+      "A plant can have multiple purchasing organization, each of which is designated for different purposes.",
+      "A plant can have multiple storage organization, each of which is designated for different purposes."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 249,
+    "question": "Tìm phát biểu SAI trong các phát biểu sau đây:",
+    "options": [
+      "Locations range from small bins to entire buildings, depending on the size of the materials being stored.",
+      "A plant must have at least one storage location if it needs to track the quantity and value of materials in its inventory",
+      "Although one plant can have multiple storage locations, each storage location can belong to only one plant",
+      "An enterprise typically track the quantity or value of supplies it purchases for a corporate office."
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 250,
+    "question": "Chọn phát biểu chính xác nhất về Purchasing Organization",
+    "options": [
+      "A purchasing organization is the group within an enterprise that performs strategic activities related to paying for one or more plants.",
+      "A purchasing organization is the unit within an enterprise that performs strategic activities related to purchasing for one or more plants.",
+      "A purchasing organization is the group within an enterprise that performs strategic activities related to purchasing for one or more plants.",
+      "A purchasing organization is the unit within an enterprise that performs strategic activities related to paying for one or more plants."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 251,
+    "question": "\"enterprise level, company level, and plant level\" là các mô hình liên quan đến:",
+    "options": [
+      "storage locations",
+      "purchasing groups",
+      "purchasing organizations",
+      "hybrid organizations"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 252,
+    "question": "\"crossplant model\" còn được gọi là",
+    "options": [
+      "enterprise-level purchasing organization",
+      "plant-level purchasing organization",
+      "plant-specific purchasing organization",
+      "company-level purchasing organization"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 253,
+    "question": "\"cross-company code purchasing organization\" còn được xem là",
+    "options": [
+      "plant-level purchasing organization",
+      "enterprise-level purchasing organization",
+      "enterprise-level code purchasing organization",
+      "company-level purchasing organization"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 254,
+    "question": "Phát biểu nào sau đây không chính xác?",
+    "options": [
+      "Purchasing organizations are responsible for the strategic aspects of purchasing",
+      "A purchasing group is not always an entity within the company",
+      "Purchasing groups are responsible for the strategic aspects of purchasing",
+      "Purchasing groups carry out the day-to-day purchasing activities."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 255,
+    "question": "Dữ liệu quan trọng trong purchasing view là:",
+    "options": [
+      "purchasing group, valuation currency, delivery tolerances",
+      "purchasing group, valuation currency, valuation class",
+      "purchasing group, goods receipt processing time, valuation class",
+      "purchasing group, goods receipt processing time, delivery tolerances"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 256,
+    "question": "Dữ liệu kế toán bao gồm:",
+    "options": [
+      "tax-related data, bank data, payment terms, determining prices",
+      "tax-related data, bank data, payment terms and methods",
+      "tax-related data, bank data, payment terms, verifying invoices",
+      "tax-related data, bank data, communication information"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 257,
+    "question": "Phát biểu nào sau đây không chính xác:",
+    "options": [
+      "There is no goods receipt for the company itself.",
+      "Under a subcontracting arrangement, a company sends materials to a vendor.",
+      "A service sheet is not a mechanism to record services.",
+      "The entire process takes place within a single organization."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 258,
+    "question": "Trong quy trình Procurement, trình tự nào sau đây là không chính xác:",
+    "options": [
+      "Stock material → Account assignment → With material master record",
+      "Account assignment → Automatic account assignment → Stock account",
+      "Stock material → With material master record → Account assignment",
+      "Enter account assignment category → Manual account assignment → Consumption account"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 259,
+    "question": "Phát biểu nào sau đây SAI:",
+    "options": [
+      "The four common goods movements are goods receipt, goods issue, stock transfer, and transfer posting.",
+      "Goods movement records the receipt of materials into storage, which results in an increase in inventory quantity.",
+      "The accounting document will identify the various general ledger accounts that are updated.",
+      "A stock transfer is used to move goods from one location to another within the organization."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 260,
+    "question": "Trình tự nào sau đây không chính xác khi đề cập đến quy trình chi tiết của Procurement:",
+    "options": [
+      "Goods receipt → Invoice verification → Payment processing",
+      "Vendor selection and evaluation → Purchase order processing → Good receipt",
+      "Determine source of supply → Vendor selection and evaluation → Purchase order processing",
+      "Invoice verification → Goods receipt → Payment processing"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 261,
+    "question": "Phát biểu nào sau đây không chính xác?",
+    "options": [
+      "Each unit produced is a “discrete” unit, meaning it is distinct from other units and it can be counted.",
+      "Process manufacturing refers to the production of materials such as paint, chemicals, and beverages that are not manufactured in individual",
+      "In discrete manufacturing, the same material is produced repeatedly over an extended period of time at a relatively constant rate.",
+      "The component materials cannot be identified after production because they are mixed together in the final product."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 262,
+    "question": "Phát biểu nào sau đây không chính xác?",
+    "options": [
+      "Repetitive manufacturing refers to the production of materials such as paint, chemicals, and beverages that are not manufactured in individual units.",
+      "Among the most common production processes are discrete, repetitive, and process manufacturing.",
+      "The component materials cannot be identified after production because they are mixed together in the final product.",
+      "The production process consists of the various steps and activities involved with the manufacture or assembly of finished goods and semifinished goods."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 263,
+    "question": "\"Quy trình sản xuất được khởi động bởi một nhu cầu để tăng tồn kho\" là phát biểu liên quan đến:",
+    "options": [
+      "increase-to-order",
+      "make-to-order",
+      "increase-to-stock",
+      "make-to-stock"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 264,
+    "question": "Trong quy trình sản xuất cơ bản (basic production), trình tự nào sau đây là không hợp lý?",
+    "options": [
+      "Issue raw materials → Create product → Receive finished goods",
+      "Authorize production → Request production → Issue raw materials",
+      "Request production → Authorize production → Issue raw materials",
+      "Request production → Authorize production → Issue raw materials → Create product"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 265,
+    "question": "Vai trò của các quy trình kế toán là để:",
+    "options": [
+      "record the accounting consequences of the various process steps",
+      "record the financial consequences of the various process steps",
+      "get the accounting consequences of the various process steps",
+      "get financial consequences of the various process steps"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 266,
+    "question": "Các quy trình kế toán được phân thành hai loại chủ yếu là:",
+    "options": [
+      "financial accounting and accounting management",
+      "financial management and management accounting",
+      "financial accounting and management accounting",
+      "financial management and accounting management"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 267,
+    "question": "Trong những thông tin sau, thông tin nào thuộc Financial accounting:",
+    "options": [
+      "Legal reporting (financial statements), Managing the firm with regard to costs and revenues.",
+      "Tracking financial impact of processes, Defined by management needs.",
+      "Defined by laws and regulations, Communicate with investors.",
+      "External, Managing the firm with regard to costs and revenues."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 268,
+    "question": "Trong những thông tin sau, thông tin nào thuộc Management accounting?",
+    "options": [
+      "Legal reporting, Defined by management needs",
+      "Managing the firm with regard to costs and revenues, Defined by management needs",
+      "Communicate with investors, Legal reporting (financial statements)",
+      "Tracking financial impact of processes, Managing the firm with regard to costs and revenues"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 269,
+    "question": "Tìm phát biểu SAI trong các phát biểu sau:",
+    "options": [
+      "Typical financial statements are the balance sheet, income statement, and statement of cash flow",
+      "Bank ledger accounting is concerned with recording data associated with bank transactions.",
+      "A statement of cash flow displays all cash receipts and payments over a specified period of time.",
+      "An income statement is a snapshot of the organization at a point in time."
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 270,
+    "question": "Tìm phát biểu SAI trong các phát biểu sau:",
+    "options": [
+      "Accounts payable accounting is associated with the procurement process.",
+      "Accounts receivables accounting is used to record the financial impacts of business process steps.",
+      "General ledger (GL) contains much of the data needed for financial reporting.",
+      "Bank ledger accounting is concerned with recording data associated with bank transactions."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 271,
+    "question": "Các quy trình chủ yếu trong kế toán tài chính là:",
+    "options": [
+      "General accounting; Accounts receivable accounting; Accounts payable accounting; Asset accounting; Bank ledger accounting",
+      "General ledger accounting; Accounts receivable accounting; Accounts payment accounting; Asset accounting; Bank ledger accounting",
+      "General ledger accounting; Accounts receivable accounting; Accounts payable accounting; Asset accounting; Banking ledger accounting",
+      "General ledger accounting; Accounts receivable accounting; Accounts payable accounting; Asset accounting; Bank ledger accounting"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 272,
+    "question": "\"income statement\" còn gọi là:",
+    "options": [
+      "profit and loss statement",
+      "balance sheet",
+      "statement of cash flowbank ledger accounting",
+      "bank ledger accounting"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 273,
+    "question": "\"The global GBI enterprise\" được biểu diễn bởi:",
+    "options": [
+      "a company code",
+      "a company",
+      "a client",
+      "a segment"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 274,
+    "question": "Các tài khoản trong \"operative COA\" được ánh xạ vào:",
+    "options": [
+      "operational accounts in country-specific charts of account",
+      "alternative accounts in country-specific charts of account",
+      "operative accounts in country-specific charts of account",
+      "operative or operational accounts in country-specific charts of account"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 275,
+    "question": "Trong các phát biểu sau, phát biểu nào sau đây là chính xác nhất:",
+    "options": [
+      "All enterprises must maintain a country-specific COA in order to record financial data.",
+      "All enterprises must maintain a group COA in order to record financial data.",
+      "All enterprises must maintain an operative COA in order to record financial data.",
+      "All enterprises must maintain an operative COA in order to record accounting data."
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 276,
+    "question": "Which term represents what a company owns, such as cash, inventory of materials, and buildings?",
+    "options": [
+      "Liabilities",
+      "Equity",
+      "Assets",
+      "Revenues"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 277,
+    "question": "Which of the following statements about business processes is true?",
+    "options": [
+      "They are executed across multiple functions",
+      "They are initiated by some type of trigger",
+      "They involve multiple steps",
+      "All of the above"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 278,
+    "question": "Which of the following statements regarding reconciliation accounts are not true?",
+    "options": [
+      "Data are posted directly into them",
+      "Data are automatically posted into them after they are posted to the corresponding sub-ledger",
+      "The reconciliation account includes the sum of the postings of the sub-ledgers.",
+      "None of the above"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 279,
+    "question": "…………………. indicates the financial condition of a company at a specific point in time",
+    "options": [
+      "Income Statement.",
+      "Balance Sheet",
+      "Chart of Accounts",
+      "Statement of Income"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 280,
+    "question": "In order to produce X milk products, Vinamilk company needs to import milk powder Y from supplier Z. Y in SAP ERP is called",
+    "options": [
+      "Raw material",
+      "Semi-finished goods",
+      "Finished goods",
+      "Trading goods"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 281,
+    "question": "In order to start the order-to-cash process, which document could be received from customer before? (Choose the best option)",
+    "options": [
+      "Quotation",
+      "Customer Inquiry",
+      "Purchase order",
+      "Sales document"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 282,
+    "question": "Fulfillment tasks in SAP system are done by the staffs from",
+    "options": [
+      "Sales & Distribution (SD) department",
+      "Financial Accounting (FI) department",
+      "Materials Management (MM) department",
+      "All of above"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 283,
+    "question": "Which documents are transaction data which created from procure-to-pay process?",
+    "options": [
+      "Customer inquiry, Quotation, Sales order, Outbound delivery document, Packing list, Goods issue, Invoice, Confirmation of Payment",
+      "Purchase requisition, Request for quotation, Quotation, Purchase order, Goods receipt, Packing list, Invoice, Confirmation of payment.",
+      "Purchase requisition, planned order, production order, goods receipt, goods issue",
+      "None of above"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 284,
+    "question": "............ is concerned with matching the demand for materials in the organization with the supply",
+    "options": [
+      "Business Planning",
+      "The Silo Effect",
+      "Project Management",
+      "Material Planning"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 285,
+    "question": "Master data that companies use to determine the selling prices of their products",
+    "options": [
+      "Pricing Conditions",
+      "Output Conditions",
+      "Shipping Point",
+      "Partner Functions"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 286,
+    "question": "Which of the following statements are NOT true",
+    "options": [
+      "Accounts receivable accounting is concerned with customers.",
+      "Expenses are what the company owes to others, including money owed to vendors and loans from financial institutions",
+      "Accounts payable accounting is not associated with the fulfillment process.",
+      "Within accounts receivable accounting, when a payment is made the bank account is debited and the appropriate customer account is credited."
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 287,
+    "question": "Which term refers to business processes that are not executed by a single group or function?",
+    "options": [
+      "Silo Effect",
+      "Cross-Functional",
+      "Functional Structure",
+      "Organizational Structure"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 288,
+    "question": "In fulfilment process, when Goods issue is created, which accounts will be affected?",
+    "options": [
+      "Inventory account increased, customer receivable account increased",
+      "Inventory account increased, Cost of goods sold account decreased",
+      "Inventory account decreased, Cost of goods sold account increased",
+      "Inventory account decreased, customer receivable account decreased"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 289,
+    "question": "Which term refers to an ordered listing of accounts that comprise a company’s general ledger?",
+    "options": [
+      "General ledger",
+      "Balance sheet",
+      "Bank ledger",
+      "Chart of accounts (COA)"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 290,
+    "question": "In Fulfillment process, when invoice is created, which accounts will be affected?",
+    "options": [
+      "Revenue account increased, customer receivable accountincreased",
+      "Revenue account increased, cost of goods sold increased.",
+      "Revenue account decreased, cost of goods sold account decreased",
+      "Revenue account decreased, customer receivable account decreased"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 291,
+    "question": "A three-way match involves which of the following documents?",
+    "options": [
+      "Purchase Order, Goods Receipt Document, Invoice",
+      "Purchase Requisition, Goods Receipt Document, Invoice",
+      "Purchase Order, Packing List, Invoice",
+      "Purchase Requisition, Packing List, Invoice"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 2,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 292,
+    "question": "Which term does represent the debt that the company owes to external partners, including the debt owed to the supplier and loans from financial institutions?",
+    "options": [
+      "Liabilities",
+      "Equity",
+      "Assets",
+      "Revenues"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 293,
+    "question": "Which process uses historical data and sales forecasts to plan which materials will be procured and produced?",
+    "options": [
+      "Material Planning",
+      "Procurement Process",
+      "Production Process",
+      "Fulfillment Process."
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 6,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 294,
+    "question": "Which of the following statements regarding reconciliation accounts are not true?",
+    "options": [
+      "Data are posted directly into them",
+      "Data are automatically posted into them after they are posted to the corresponding sub-ledger",
+      "The reconciliation account includes the sum of the postings of the sub-ledgers",
+      "None of the above"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 295,
+    "question": "Which of the following is used to report data needed to meet legal and regulatory requirements?",
+    "options": [
+      "Assets",
+      "Equity",
+      "Tangible document",
+      "Financial statement"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 296,
+    "question": "The following statement “ABC company will obtain at least 200000 USD in profit in 2017” shows",
+    "options": [
+      "Business goal",
+      "Business mission",
+      "Business vision",
+      "All of above"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 1,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 297,
+    "question": "Which of the following equation does represent the balance of balance sheet accounts in FI?",
+    "options": [
+      "Equities = Liabilities + Assets",
+      "Assets = Liabilities",
+      "Assets = Liabilities + Equities",
+      "Liabilities = Equities + Assets"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 5,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 298,
+    "question": "Which of the following steps in the fulfillment process have an impact on the financials of the company receiving the order from the customer?",
+    "options": [
+      "receive customer inquiry, send quotation",
+      "send quotation",
+      "receive customer purchase order",
+      "send shipment, receive customer payment"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 299,
+    "question": ". Which of the following documents informs about the contents in a shipment?",
+    "options": [
+      "Invoice",
+      "Purchase Order",
+      "Goods Receipt Document",
+      "Packing List"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 4,
+    "timeMin": 0.5,
+    "images": []
+  },
+  {
+    "id": 300,
+    "question": "Which information does help to manage the whole fullfilment process?",
+    "options": [
+      "Schedule lines",
+      "Conditions",
+      "Item conditions",
+      "Document flow"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 3,
+    "timeMin": 0.5,
+    "images": []
+  }
+]

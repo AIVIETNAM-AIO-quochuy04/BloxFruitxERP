@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs & local OS files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# Ignore raw source PDF (contains personal download watermark; extracted JSON & diagrams are tracked)
+*.pdf
