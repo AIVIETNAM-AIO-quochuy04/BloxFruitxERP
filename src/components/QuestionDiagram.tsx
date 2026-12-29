@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ZoomIn, X } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 export const QuestionDiagram: React.FC<{ images?: string[] }> = ({ images }) => {
   const [zoomSrc, setZoomSrc] = useState<string | null>(null);
@@ -20,7 +21,7 @@ export const QuestionDiagram: React.FC<{ images?: string[] }> = ({ images }) => 
         {images.map((src, i) => (
           <div
             key={i}
-            onClick={() => setZoomSrc(src)}
+            onClick={() => setZoomSrc(assetUrl(src))}
             style={{
               position: 'relative',
               background: '#ffffff',
@@ -33,7 +34,7 @@ export const QuestionDiagram: React.FC<{ images?: string[] }> = ({ images }) => 
             title="Nhấn để phóng to sơ đồ"
           >
             <img
-              src={src}
+              src={assetUrl(src)}
               alt={`Sơ đồ ERP ${i + 1}`}
               style={{
                 maxHeight: 195,

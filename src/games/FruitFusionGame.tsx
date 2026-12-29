@@ -7,6 +7,7 @@ import { DevilFruitCube } from '../components/BloxModels';
 import { FilterBar } from '../components/FilterBar';
 import { QuestionDiagram } from '../components/QuestionDiagram';
 import { sound } from '../utils/sound';
+import { assetUrl } from '../utils/assetUrl';
 
 interface FruitFusionGameProps {
   progress: PlayerProgress;
@@ -264,7 +265,7 @@ export const FruitFusionGame: React.FC<FruitFusionGameProps> = ({
                 <>
                   {tile.matched && tile.fruit.portraitUrl ? (
                     <img
-                      src={tile.fruit.portraitUrl}
+                      src={assetUrl(tile.fruit.portraitUrl)}
                       alt={tile.fruit.name}
                       style={{
                         width: '74%',

@@ -5,6 +5,7 @@ import { CHAPTER_INFO, DEVIL_FRUITS, getFruitById } from '../data/bloxFruits';
 import { ALL_QUESTIONS, getMasterySummary } from '../utils/questionPool';
 import { DevilFruitCube } from './BloxModels';
 import { sound } from '../utils/sound';
+import { assetUrl } from '../utils/assetUrl';
 
 interface LobbyViewProps {
   progress: PlayerProgress;
@@ -112,7 +113,7 @@ export const LobbyView: React.FC<LobbyViewProps> = ({ progress, onNavigate }) =>
           style={{
             position: 'absolute',
             inset: 0,
-            backgroundImage: 'url(/assets/hero-banner.jpg)',
+            backgroundImage: `url(${assetUrl('/assets/hero-banner.jpg')})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             opacity: 0.34,
@@ -216,7 +217,7 @@ export const LobbyView: React.FC<LobbyViewProps> = ({ progress, onNavigate }) =>
               <DevilFruitCube fruit={equipped} size={84} className="bf-float" />
               {equipped.portraitUrl && (
                 <img
-                  src={equipped.portraitUrl}
+                  src={assetUrl(equipped.portraitUrl)}
                   alt={equipped.transformName}
                   style={{
                     width: 88,
@@ -290,7 +291,7 @@ export const LobbyView: React.FC<LobbyViewProps> = ({ progress, onNavigate }) =>
               >
                 {g.artwork && (
                   <img
-                    src={g.artwork}
+                    src={assetUrl(g.artwork)}
                     alt={g.title}
                     style={{
                       position: 'absolute',

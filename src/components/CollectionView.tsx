@@ -4,6 +4,7 @@ import { DEVIL_FRUITS, RARITY_COLORS } from '../data/bloxFruits';
 import { PlayerProgress } from '../types';
 import { CharacterAvatar, DevilFruitCube } from './BloxModels';
 import { sound } from '../utils/sound';
+import { assetUrl } from '../utils/assetUrl';
 
 interface CollectionViewProps {
   progress: PlayerProgress;
@@ -183,7 +184,7 @@ export const CollectionView: React.FC<CollectionViewProps> = ({ progress, onEqui
             {previewTransformed && selectedFruit.portraitUrl ? (
               <div style={{ position: 'relative' }}>
                 <img
-                  src={selectedFruit.portraitUrl}
+                  src={assetUrl(selectedFruit.portraitUrl)}
                   alt={selectedFruit.transformName}
                   className="bf-float-fast"
                   style={{

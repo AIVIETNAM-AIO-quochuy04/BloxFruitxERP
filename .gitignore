@@ -13,3 +13,4 @@ Thumbs.db
 
 # Ignore raw source PDF (contains personal download watermark; extracted JSON & diagrams are tracked)
 *.pdf
+

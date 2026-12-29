@@ -7,6 +7,7 @@ import { BossAvatar, CharacterAvatar, DevilFruitCube } from '../components/BloxM
 import { FilterBar } from '../components/FilterBar';
 import { QuestionDiagram } from '../components/QuestionDiagram';
 import { sound } from '../utils/sound';
+import { assetUrl } from '../utils/assetUrl';
 
 interface BossRaidGameProps {
   progress: PlayerProgress;
@@ -224,7 +225,7 @@ export const BossRaidGame: React.FC<BossRaidGameProps> = ({
 
                 <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 10 }}>
                   <img
-                    src={boss.portraitUrl}
+                    src={assetUrl(boss.portraitUrl)}
                     alt={boss.name}
                     style={{
                       width: 132,
@@ -330,7 +331,7 @@ export const BossRaidGame: React.FC<BossRaidGameProps> = ({
               {transformed && fruit.portraitUrl ? (
                 <div className={heroAnim === 'attack' ? 'bf-attack-lunge' : heroAnim === 'hurt' ? 'bf-hurt-shake' : 'bf-float-fast'} style={{ position: 'relative' }}>
                   <img
-                    src={fruit.portraitUrl}
+                    src={assetUrl(fruit.portraitUrl)}
                     alt={fruit.transformName}
                     style={{
                       width: 158,
@@ -428,7 +429,7 @@ export const BossRaidGame: React.FC<BossRaidGameProps> = ({
             <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: 170 }}>
               {selectedBoss.portraitUrl ? (
                 <img
-                  src={selectedBoss.portraitUrl}
+                  src={assetUrl(selectedBoss.portraitUrl)}
                   alt={selectedBoss.name}
                   className={bossAnim === 'hurt' ? 'bf-hurt-shake' : bossAnim === 'attack' ? 'bf-boss-lunge' : 'bf-float'}
                   style={{
