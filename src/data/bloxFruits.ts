@@ -38,7 +38,7 @@ export const CHAPTER_INFO: Record<number, { title: string; sea: string; island: 
     color: '#f43f5e',
   },
   7: {
-    title: 'Chương 7: Đề Thi Thật UIT 21–22 & 22–23 (English)',
+    title: 'Chương 7: Đề Thi Thật UIT 21–22 & 22–23',
     sea: 'Third Sea',
     island: 'Mirage Island (Final Exam)',
     color: '#22d3ee',

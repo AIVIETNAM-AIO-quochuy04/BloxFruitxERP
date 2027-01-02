@@ -1072,7 +1072,7 @@
   },
   {
     "id": 64,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… refers to all of the activities involved in buying or acquiring the materials used by the organization, such as raw materials needed to make products.”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… đề cập đến tất cả các hoạt động liên quan đến việc mua sắm hoặc tiếp nhận nguyên vật liệu (materials) được tổ chức sử dụng, chẳng hạn như raw materials cần để sản xuất sản phẩm.”",
     "options": [
       "Procurement process",
       "Fulfillment process",
@@ -1089,7 +1089,7 @@
   },
   {
     "id": 65,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “…involves the actual creation of the products within the organization.”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… liên quan đến việc trực tiếp tạo ra sản phẩm bên trong tổ chức.”",
     "options": [
       "Procurement process",
       "Fulfillment process",
@@ -1106,7 +1106,7 @@
   },
   {
     "id": 66,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “…consists of all the steps involved in selling and delivering the products to the organization’s customers.”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… bao gồm tất cả các bước liên quan đến việc bán và giao sản phẩm đến khách hàng của tổ chức.”",
     "options": [
       "Procurement process",
       "Fulfillment process",
@@ -1123,7 +1123,7 @@
   },
   {
     "id": 67,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… uses historical data and sales forecasts to plan which materials will be procured and produced and in what quantities.”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… sử dụng dữ liệu lịch sử và dự báo bán hàng (sales forecasts) để lập kế hoạch nguyên vật liệu nào sẽ được mua và sản xuất, với số lượng bao nhiêu.”",
     "options": [
       "Procurement process",
       "Fulfillment process",
@@ -1140,7 +1140,7 @@
   },
   {
     "id": 68,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… supports the design and development of products from the initial product idea stage through the discontinuation of the product.”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… hỗ trợ việc thiết kế và phát triển sản phẩm từ giai đoạn ý tưởng ban đầu cho đến khi sản phẩm ngừng kinh doanh.”",
     "options": [
       "Lifecycle data management process",
       "Asset management process",
@@ -1157,7 +1157,7 @@
   },
   {
     "id": 69,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… is used to store and track the materials.”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… được sử dụng để lưu trữ và theo dõi nguyên vật liệu (materials).”",
     "options": [
       "Lifecycle data management process",
       "Asset management process",
@@ -1174,7 +1174,7 @@
   },
   {
     "id": 70,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… track the financial impacts of process steps with the goal of meeting legal reporting requirements.”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… theo dõi tác động tài chính của các bước trong quy trình nhằm đáp ứng các yêu cầu báo cáo theo quy định pháp luật.”",
     "options": [
       "Lifecycle data management process",
       "Financial accounting (FI) process",
@@ -1191,7 +1191,7 @@
   },
   {
     "id": 71,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… focus on internal reporting to manage costs and revenues.”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… tập trung vào báo cáo nội bộ để quản lý chi phí (costs) và doanh thu (revenues).”",
     "options": [
       "Lifecycle data management process",
       "Financial accounting (FI) process",
@@ -1208,7 +1208,7 @@
   },
   {
     "id": 72,
-    "question": "Câu nói sau đây mô tả về loại qui trình nghiệp vụ nào? “… consists of numerous processes related to all aspects of managing people in an organization … The processes are recruitment, hiring, training, compensation and benefits management, payroll administration…”",
+    "question": "Câu nói sau đây mô tả về loại quy trình nghiệp vụ nào? “… bao gồm nhiều quy trình liên quan đến mọi khía cạnh quản trị con người trong tổ chức như tuyển dụng, đào tạo, quản lý lương thưởng và phúc lợi, tính lương (payroll)...”",
     "options": [
       "Lifecycle data management process",
       "Financial accounting (FI) process",
@@ -4730,7 +4730,7 @@
   },
   {
     "id": 276,
-    "question": "Which term represents what a company owns, such as cash, inventory of materials, and buildings?",
+    "question": "Thuật ngữ nào đại diện cho những gì công ty sở hữu, chẳng hạn như tiền mặt (cash), tồn kho nguyên vật liệu (inventory of materials) và nhà xưởng (buildings)?",
     "options": [
       "Liabilities",
       "Equity",
@@ -4747,12 +4747,12 @@
   },
   {
     "id": 277,
-    "question": "Which of the following statements about business processes is true?",
+    "question": "Phát biểu nào sau đây về business processes (quy trình nghiệp vụ) là ĐÚNG?",
     "options": [
-      "They are executed across multiple functions",
-      "They are initiated by some type of trigger",
-      "They involve multiple steps",
-      "All of the above"
+      "Chúng được thực thi xuyên suốt nhiều bộ phận chức năng (multiple functions)",
+      "Chúng được khởi phát bởi một tác nhân kích hoạt nào đó (trigger)",
+      "Chúng bao gồm nhiều bước (multiple steps)",
+      "Tất cả các đáp án trên đều đúng"
     ],
     "answer": 3,
     "points": 0.2,
@@ -4764,12 +4764,12 @@
   },
   {
     "id": 278,
-    "question": "Which of the following statements regarding reconciliation accounts are not true?",
+    "question": "Phát biểu nào sau đây về reconciliation accounts (tài khoản đối chiếu) là KHÔNG đúng?",
     "options": [
-      "Data are posted directly into them",
-      "Data are automatically posted into them after they are posted to the corresponding sub-ledger",
-      "The reconciliation account includes the sum of the postings of the sub-ledgers.",
-      "None of the above"
+      "Dữ liệu được hạch toán trực tiếp (posted directly) vào chúng",
+      "Dữ liệu được hạch toán tự động vào chúng sau khi được ghi nhận vào sổ chi tiết (sub-ledger) tương ứng",
+      "Reconciliation account bao gồm tổng các bút toán của các sub-ledger",
+      "Không có đáp án nào ở trên"
     ],
     "answer": 0,
     "points": 0.2,
@@ -4781,7 +4781,7 @@
   },
   {
     "id": 279,
-    "question": "…………………. indicates the financial condition of a company at a specific point in time",
+    "question": "…………………. phản ánh tình hình tài chính của công ty tại một thời điểm cụ thể:",
     "options": [
       "Income Statement.",
       "Balance Sheet",
@@ -4798,7 +4798,7 @@
   },
   {
     "id": 280,
-    "question": "In order to produce X milk products, Vinamilk company needs to import milk powder Y from supplier Z. Y in SAP ERP is called",
+    "question": "Để sản xuất sản phẩm sữa X, công ty Vinamilk cần nhập khẩu sữa bột Y từ nhà cung cấp Z. Trong SAP ERP, Y được gọi là:",
     "options": [
       "Raw material",
       "Semi-finished goods",
@@ -4815,7 +4815,7 @@
   },
   {
     "id": 281,
-    "question": "In order to start the order-to-cash process, which document could be received from customer before? (Choose the best option)",
+    "question": "Để bắt đầu quy trình order-to-cash, chứng từ nào có thể được nhận từ khách hàng trước tiên? (Chọn đáp án đúng nhất)",
     "options": [
       "Quotation",
       "Customer Inquiry",
@@ -4832,12 +4832,12 @@
   },
   {
     "id": 282,
-    "question": "Fulfillment tasks in SAP system are done by the staffs from",
+    "question": "Các tác vụ trong quy trình Fulfillment trên hệ thống SAP được thực hiện bởi nhân viên của phòng ban nào?",
     "options": [
-      "Sales & Distribution (SD) department",
-      "Financial Accounting (FI) department",
-      "Materials Management (MM) department",
-      "All of above"
+      "Phòng Sales & Distribution (SD)",
+      "Phòng Financial Accounting (FI)",
+      "Phòng Materials Management (MM)",
+      "Tất cả các đáp án trên"
     ],
     "answer": 3,
     "points": 0.2,
@@ -4849,12 +4849,12 @@
   },
   {
     "id": 283,
-    "question": "Which documents are transaction data which created from procure-to-pay process?",
+    "question": "Nhóm chứng từ nào là transaction data được tạo ra từ quy trình procure-to-pay?",
     "options": [
       "Customer inquiry, Quotation, Sales order, Outbound delivery document, Packing list, Goods issue, Invoice, Confirmation of Payment",
-      "Purchase requisition, Request for quotation, Quotation, Purchase order, Goods receipt, Packing list, Invoice, Confirmation of payment.",
+      "Purchase requisition, Request for quotation, Quotation, Purchase order, Goods receipt, Packing list, Invoice, Confirmation of payment",
       "Purchase requisition, planned order, production order, goods receipt, goods issue",
-      "None of above"
+      "Không có đáp án nào ở trên"
     ],
     "answer": 1,
     "points": 0.2,
@@ -4866,7 +4866,7 @@
   },
   {
     "id": 284,
-    "question": "............ is concerned with matching the demand for materials in the organization with the supply",
+    "question": "……………. liên quan đến việc cân đối nhu cầu nguyên vật liệu (demand for materials) trong tổ chức với nguồn cung (supply):",
     "options": [
       "Business Planning",
       "The Silo Effect",
@@ -4883,7 +4883,7 @@
   },
   {
     "id": 285,
-    "question": "Master data that companies use to determine the selling prices of their products",
+    "question": "Master data mà doanh nghiệp sử dụng để xác định giá bán (selling prices) của sản phẩm là:",
     "options": [
       "Pricing Conditions",
       "Output Conditions",
@@ -4900,12 +4900,12 @@
   },
   {
     "id": 286,
-    "question": "Which of the following statements are NOT true",
+    "question": "Phát biểu nào sau đây là KHÔNG đúng?",
     "options": [
-      "Accounts receivable accounting is concerned with customers.",
-      "Expenses are what the company owes to others, including money owed to vendors and loans from financial institutions",
-      "Accounts payable accounting is not associated with the fulfillment process.",
-      "Within accounts receivable accounting, when a payment is made the bank account is debited and the appropriate customer account is credited."
+      "Accounts receivable accounting (kế toán phải thu) liên quan đến khách hàng",
+      "Expenses (chi phí) là những gì công ty nợ người khác, bao gồm tiền nợ nhà cung cấp (vendors) và các khoản vay từ tổ chức tài chính",
+      "Accounts payable accounting (kế toán phải trả) không liên quan đến quy trình fulfillment",
+      "Trong accounts receivable accounting, khi thanh toán được thực hiện thì tài khoản ngân hàng (bank account) được ghi nợ (debited) và tài khoản khách hàng tương ứng được ghi có (credited)"
     ],
     "answer": 1,
     "points": 0.2,
@@ -4917,7 +4917,7 @@
   },
   {
     "id": 287,
-    "question": "Which term refers to business processes that are not executed by a single group or function?",
+    "question": "Thuật ngữ nào đề cập đến các quy trình nghiệp vụ (business processes) không được thực hiện bởi một nhóm hay một chức năng đơn lẻ?",
     "options": [
       "Silo Effect",
       "Cross-Functional",
@@ -4934,12 +4934,12 @@
   },
   {
     "id": 288,
-    "question": "In fulfilment process, when Goods issue is created, which accounts will be affected?",
+    "question": "Trong quy trình fulfillment, khi Goods issue (xuất kho) được tạo ra, những tài khoản nào sẽ bị tác động?",
     "options": [
-      "Inventory account increased, customer receivable account increased",
-      "Inventory account increased, Cost of goods sold account decreased",
-      "Inventory account decreased, Cost of goods sold account increased",
-      "Inventory account decreased, customer receivable account decreased"
+      "Tài khoản Inventory tăng, tài khoản Customer receivable tăng",
+      "Tài khoản Inventory tăng, tài khoản Cost of goods sold giảm",
+      "Tài khoản Inventory giảm, tài khoản Cost of goods sold tăng",
+      "Tài khoản Inventory giảm, tài khoản Customer receivable giảm"
     ],
     "answer": 2,
     "points": 0.2,
@@ -4951,7 +4951,7 @@
   },
   {
     "id": 289,
-    "question": "Which term refers to an ordered listing of accounts that comprise a company’s general ledger?",
+    "question": "Thuật ngữ nào đề cập đến danh mục tài khoản có thứ tự cấu thành nên sổ cái (general ledger) của công ty?",
     "options": [
       "General ledger",
       "Balance sheet",
@@ -4968,12 +4968,12 @@
   },
   {
     "id": 290,
-    "question": "In Fulfillment process, when invoice is created, which accounts will be affected?",
+    "question": "Trong quy trình Fulfillment, khi Invoice (hóa đơn) được tạo ra, những tài khoản nào sẽ bị tác động?",
     "options": [
-      "Revenue account increased, customer receivable accountincreased",
-      "Revenue account increased, cost of goods sold increased.",
-      "Revenue account decreased, cost of goods sold account decreased",
-      "Revenue account decreased, customer receivable account decreased"
+      "Tài khoản Revenue tăng, tài khoản Customer receivable tăng",
+      "Tài khoản Revenue tăng, tài khoản Cost of goods sold tăng",
+      "Tài khoản Revenue giảm, tài khoản Cost of goods sold giảm",
+      "Tài khoản Revenue giảm, tài khoản Customer receivable giảm"
     ],
     "answer": 0,
     "points": 0.2,
@@ -4985,7 +4985,7 @@
   },
   {
     "id": 291,
-    "question": "A three-way match involves which of the following documents?",
+    "question": "Kiểm tra đối chiếu 3 bên (three-way match) bao gồm những chứng từ nào sau đây?",
     "options": [
       "Purchase Order, Goods Receipt Document, Invoice",
       "Purchase Requisition, Goods Receipt Document, Invoice",
@@ -5002,7 +5002,7 @@
   },
   {
     "id": 292,
-    "question": "Which term does represent the debt that the company owes to external partners, including the debt owed to the supplier and loans from financial institutions?",
+    "question": "Thuật ngữ nào đại diện cho các khoản nợ mà công ty phải trả cho đối tác bên ngoài, bao gồm nợ nhà cung cấp (supplier) và các khoản vay từ tổ chức tài chính?",
     "options": [
       "Liabilities",
       "Equity",
@@ -5019,7 +5019,7 @@
   },
   {
     "id": 293,
-    "question": "Which process uses historical data and sales forecasts to plan which materials will be procured and produced?",
+    "question": "Quy trình nào sử dụng dữ liệu lịch sử và dự báo bán hàng (sales forecasts) để lập kế hoạch mua sắm và sản xuất nguyên vật liệu?",
     "options": [
       "Material Planning",
       "Procurement Process",
@@ -5036,12 +5036,12 @@
   },
   {
     "id": 294,
-    "question": "Which of the following statements regarding reconciliation accounts are not true?",
+    "question": "Phát biểu nào sau đây về reconciliation accounts (tài khoản đối chiếu) là KHÔNG đúng?",
     "options": [
-      "Data are posted directly into them",
-      "Data are automatically posted into them after they are posted to the corresponding sub-ledger",
-      "The reconciliation account includes the sum of the postings of the sub-ledgers",
-      "None of the above"
+      "Dữ liệu được hạch toán trực tiếp (posted directly) vào chúng",
+      "Dữ liệu được hạch toán tự động vào chúng sau khi được ghi nhận vào sổ chi tiết (sub-ledger) tương ứng",
+      "Reconciliation account bao gồm tổng các bút toán của các sub-ledger",
+      "Không có đáp án nào ở trên"
     ],
     "answer": 0,
     "points": 0.2,
@@ -5053,7 +5053,7 @@
   },
   {
     "id": 295,
-    "question": "Which of the following is used to report data needed to meet legal and regulatory requirements?",
+    "question": "Thành phần nào sau đây được dùng để báo cáo dữ liệu nhằm đáp ứng các yêu cầu pháp lý và quy định (legal and regulatory requirements)?",
     "options": [
       "Assets",
       "Equity",
@@ -5070,12 +5070,12 @@
   },
   {
     "id": 296,
-    "question": "The following statement “ABC company will obtain at least 200000 USD in profit in 2017” shows",
+    "question": "Phát biểu “Công ty ABC sẽ đạt lợi nhuận ít nhất 200.000 USD trong năm 2017” thể hiện:",
     "options": [
-      "Business goal",
-      "Business mission",
-      "Business vision",
-      "All of above"
+      "Mục tiêu doanh nghiệp (Business goal)",
+      "Sứ mệnh doanh nghiệp (Business mission)",
+      "Tầm nhìn doanh nghiệp (Business vision)",
+      "Tất cả các đáp án trên"
     ],
     "answer": 0,
     "points": 0.2,
@@ -5087,7 +5087,7 @@
   },
   {
     "id": 297,
-    "question": "Which of the following equation does represent the balance of balance sheet accounts in FI?",
+    "question": "Phương trình nào sau đây biểu diễn sự cân bằng của các tài khoản bảng cân đối kế toán (balance sheet accounts) trong phân hệ FI?",
     "options": [
       "Equities = Liabilities + Assets",
       "Assets = Liabilities",
@@ -5104,12 +5104,12 @@
   },
   {
     "id": 298,
-    "question": "Which of the following steps in the fulfillment process have an impact on the financials of the company receiving the order from the customer?",
+    "question": "Những bước nào sau đây trong quy trình fulfillment có tác động đến tài chính (financials) của công ty nhận đơn hàng từ khách hàng?",
     "options": [
-      "receive customer inquiry, send quotation",
-      "send quotation",
-      "receive customer purchase order",
-      "send shipment, receive customer payment"
+      "Nhận customer inquiry, gửi quotation",
+      "Gửi quotation",
+      "Nhận customer purchase order",
+      "Giao hàng (send shipment), nhận thanh toán từ khách hàng (receive customer payment)"
     ],
     "answer": 3,
     "points": 0.2,
@@ -5121,7 +5121,7 @@
   },
   {
     "id": 299,
-    "question": ". Which of the following documents informs about the contents in a shipment?",
+    "question": "Chứng từ nào sau đây cung cấp thông tin về nội dung hàng hóa bên trong một lô hàng (shipment)?",
     "options": [
       "Invoice",
       "Purchase Order",
@@ -5138,7 +5138,7 @@
   },
   {
     "id": 300,
-    "question": "Which information does help to manage the whole fullfilment process?",
+    "question": "Thông tin nào giúp quản lý và kiểm soát toàn bộ quy trình fulfillment?",
     "options": [
       "Schedule lines",
       "Conditions",
@@ -5155,12 +5155,12 @@
   },
   {
     "id": 301,
-    "question": "An ERP system helps to:",
+    "question": "Hệ thống ERP giúp:",
     "options": [
-      "Meet diverse customer needs",
-      "Resolve conflicts between departments",
-      "Automate business processes and functions, process information, etc.",
-      "All of the above"
+      "Đáp ứng các nhu cầu khác nhau của khách hàng",
+      "Giải quyết xung đột giữa các bộ phận",
+      "Tự động hóa quy trình và chức năng kinh doanh, xử lý thông tin, v.v.",
+      "Tất cả đáp án đều đúng"
     ],
     "answer": 3,
     "points": 0.2,
@@ -5172,12 +5172,12 @@
   },
   {
     "id": 302,
-    "question": "What does the concept of MRP run mean?",
+    "question": "Khái niệm MRP run nghĩa là:",
     "options": [
-      "Calculating lead time for production",
-      "Creating procurement orders (Manufacturing Order or Purchase Order) with the required order or production quantities",
-      "A method that is triggered automatically or manually",
-      "Calculating the quantities of raw materials needed for production"
+      "Tính toán thời gian lead time cho sản xuất",
+      "Tạo các procurement (Manufacturing Order hoặc Purchase Order) với số lượng đặt hàng hoặc sản xuất cần thiết",
+      "Là một phương thức được gọi tự động hoặc bằng tay",
+      "Tính toán số lượng nguyên vật liệu cần thiết cho sản xuất"
     ],
     "answer": 3,
     "points": 0.2,
@@ -5189,7 +5189,7 @@
   },
   {
     "id": 303,
-    "question": "Which of the following objects does a warehouse manager use to record goods receipt?",
+    "question": "Sử dụng đối tượng nào sau đây để nhà quản lý kho ghi nhận việc nhập hàng?",
     "options": [
       "Supplier Invoice",
       "Delivery",
@@ -5206,12 +5206,12 @@
   },
   {
     "id": 304,
-    "question": "Accounts Payable account (TK 331) is used to record payables for which of the following entities?",
+    "question": "TÀI KHOẢN PHẢI TRẢ (TK 331 - Accounts Payable) dùng để ghi nhận CÔNG NỢ của đối tượng nào sau đây?",
     "options": [
-      "Vendor / Supplier",
-      "Other entities",
-      "Employees",
-      "Customers"
+      "Nhà cung cấp (Vendor / Supplier)",
+      "Đối tượng khác",
+      "Nhân viên",
+      "Khách hàng"
     ],
     "answer": 0,
     "points": 0.2,
@@ -5223,7 +5223,7 @@
   },
   {
     "id": 305,
-    "question": "In the Production Process, which of the following is Transaction Data?",
+    "question": "Trong quy trình sản xuất (Production Process), dữ liệu nào được liệt kê sau đây là dữ liệu giao dịch (transaction data)?",
     "options": [
       "Bill of Material (BOM)",
       "Product information",
@@ -5240,12 +5240,12 @@
   },
   {
     "id": 306,
-    "question": "When a customer receives goods from the company and wants to know which customer Purchase Order this shipment belongs to, how should the company support the customer?",
+    "question": "Khi khách hàng nhận hàng từ công ty và muốn biết chuyến hàng này là cho lệnh mua hàng nào (Purchase Order) của khách hàng, phía công ty sẽ làm sao để hỗ trợ khách hàng?",
     "options": [
-      "There is no way to do this",
-      "No need to check, just deliver the goods",
-      "Manually review all of the customer's Purchase Orders together with the customer",
-      "Use the reference code field in the Delivery Order to store the customer's Purchase Order number"
+      "Không có cách nào",
+      "Không cần kiểm tra, cứ giao hàng",
+      "Cùng với khách hàng rà soát lại các đơn mua hàng (Purchase Order) của khách hàng",
+      "Sử dụng reference code trong phiếu xuất kho (Delivery Order) để lưu mã đơn mua hàng (Purchase Order) của khách hàng"
     ],
     "answer": 3,
     "points": 0.2,
@@ -5257,12 +5257,12 @@
   },
   {
     "id": 307,
-    "question": "Planning of Production Program refers to:",
+    "question": "Hoạch định chương trình sản xuất (Planning of Production Program) là:",
     "options": [
-      "Production strategies such as MTO (Make-to-Order) & MTS (Make-to-Stock)",
-      "Determining the quantity of raw materials to manufacture",
-      "Determining the quantity of raw materials to purchase",
-      "All other answers are incorrect"
+      "Ám chỉ chiến lược sản xuất MTO (Make-to-Order) & MTS (Make-to-Stock)",
+      "Quyết định số lượng nguyên vật liệu cần sản xuất",
+      "Quyết định số lượng nguyên vật liệu cần mua",
+      "Các đáp án khác đều SAI"
     ],
     "answer": 0,
     "points": 0.2,
@@ -5274,12 +5274,12 @@
   },
   {
     "id": 308,
-    "question": "A Request for Quotation (RFQ) can have:",
+    "question": "Một Request for Quotation (RFQ) có thể có:",
     "options": [
-      "Only one corresponding Purchase Order",
-      "More than one Quotation",
-      "Only one Vendor / Supplier",
-      "Only one corresponding Quotation"
+      "Duy nhất 1 lệnh mua hàng (Purchase Order) tương ứng",
+      "Nhiều hơn một Quotation",
+      "Duy nhất một nhà cung cấp (Vendor)",
+      "Duy nhất một Quotation tương ứng"
     ],
     "answer": 1,
     "points": 0.2,
@@ -5291,12 +5291,12 @@
   },
   {
     "id": 309,
-    "question": "In the Procurement Process, which of the following documents does NOT interact with the Accounting (FI) module?",
+    "question": "Trong quy trình mua hàng (Procurement Process), chứng từ nào sau đây KHÔNG tương tác với phân hệ kế toán (FI)?",
     "options": [
-      "Invoice",
-      "Payment document (Payment Voucher / Debit Advice)",
-      "Purchase Order",
-      "Goods Receipt (Inbound Delivery)"
+      "Hóa đơn (Invoice)",
+      "Phiếu thanh toán (Phiếu chi / Báo Nợ)",
+      "Đơn mua hàng (Purchase Order)",
+      "Phiếu nhập kho (Goods Receipt)"
     ],
     "answer": 2,
     "points": 0.2,
@@ -5308,12 +5308,12 @@
   },
   {
     "id": 310,
-    "question": "Which of the following is a cost incurred when implementing an ERP system?",
+    "question": "Chi phí nào sau đây là chi phí khi triển khai ERP?",
     "options": [
-      "Hardware",
-      "Consulting",
-      "Training",
-      "All of the above"
+      "Phần cứng (Hardware)",
+      "Tư vấn (Consulting)",
+      "Đào tạo (Training)",
+      "Tất cả các đáp án"
     ],
     "answer": 3,
     "points": 0.2,
@@ -5325,12 +5325,12 @@
   },
   {
     "id": 311,
-    "question": "Which of the following statements about ERP usage is TRUE?",
+    "question": "Điều nào sau đây là ĐÚNG về phạm vi sử dụng hệ thống ERP?",
     "options": [
-      "ERP systems are used only by large organizations",
-      "ERP systems are used in both large and small organizations",
-      "ERP systems are used only by small organizations",
-      "ERP systems are used only for long-term planning"
+      "Hệ thống ERP chỉ được sử dụng cho các tổ chức lớn",
+      "Hệ thống ERP được sử dụng trong cả các tổ chức lớn và nhỏ",
+      "Hệ thống ERP chỉ được sử dụng trong các tổ chức nhỏ",
+      "Hệ thống ERP chỉ được sử dụng trong lập kế hoạch dài hạn"
     ],
     "answer": 1,
     "points": 0.2,
@@ -5342,12 +5342,12 @@
   },
   {
     "id": 312,
-    "question": "Which of the following is the \"CORE\" of an ERP system?",
+    "question": "Điều nào sau đây là “CỐT LÕI” của hệ thống ERP?",
     "options": [
-      "People and end-users",
-      "Customers",
-      "Database",
-      "Information"
+      "Con người, nhân viên sử dụng",
+      "Khách hàng",
+      "Cơ sở dữ liệu (Database)",
+      "Thông tin"
     ],
     "answer": 2,
     "points": 0.2,
@@ -5359,12 +5359,12 @@
   },
   {
     "id": 313,
-    "question": "What is the fundamental difference in an organization before and after implementing ERP?",
+    "question": "Sự khác biệt cơ bản trong một tổ chức trước và sau khi triển khai ERP là gì?",
     "options": [
-      "Databases between departments can be shared with each other",
-      "A centralized database for all departments",
-      "Departments do not have to be in the same geographical location",
-      "All of the above"
+      "Cơ sở dữ liệu giữa các phòng ban có thể chia sẻ cho nhau",
+      "Cơ sở dữ liệu tập trung cho tất cả các phòng ban",
+      "Các phòng ban có thể không cùng chung một vị trí địa lý",
+      "Tất cả những điều trên"
     ],
     "answer": 1,
     "points": 0.2,
@@ -5376,12 +5376,12 @@
   },
   {
     "id": 314,
-    "question": "In the CRM module, the concept of Account refers to which entity?",
+    "question": "Khái niệm Account trong phân hệ CRM được hiểu là đối tượng:",
     "options": [
-      "Customer company, business partner, or even competitor",
-      "Accounting ledger account",
-      "Bank account",
-      "User account"
+      "Doanh nghiệp khách hàng, đối tác hoặc kể cả đối thủ",
+      "Tài khoản kế toán",
+      "Tài khoản ngân hàng",
+      "Tài khoản người dùng"
     ],
     "answer": 0,
     "points": 0.2,
@@ -5393,12 +5393,12 @@
   },
   {
     "id": 315,
-    "question": "In the CRM module on ERP, the concept of Lead refers to:",
+    "question": "Khái niệm Lead trong phân hệ CRM trên ERP ám chỉ:",
     "options": [
-      "Sales contact / initial sales prospect",
-      "Leader of the customer's company",
-      "Sales Opportunity",
-      "Expected delivery time"
+      "Đầu mối liên hệ bán hàng (Sales contact / prospect)",
+      "Người dẫn đầu doanh nghiệp khách hàng",
+      "Cơ hội bán hàng (Opportunity)",
+      "Thời gian giao hàng dự kiến"
     ],
     "answer": 0,
     "points": 0.2,
@@ -5410,12 +5410,12 @@
   },
   {
     "id": 316,
-    "question": "In the Sales Process, which of the following is Master Data?",
+    "question": "Trong quy trình bán hàng (Sales Process), dữ liệu nào được liệt kê sau đây là dữ liệu nền (Master Data)?",
     "options": [
-      "Customer Master Data (Customer List)",
-      "Quotation",
-      "Invoice",
-      "Delivery Order"
+      "Danh mục khách hàng (Customer Master Data)",
+      "Báo giá (Quotation)",
+      "Hóa đơn (Invoice)",
+      "Phiếu xuất kho (Delivery Order)"
     ],
     "answer": 0,
     "points": 0.2,
@@ -5427,12 +5427,12 @@
   },
   {
     "id": 317,
-    "question": "Which of the following views about the relationship between the CRM module and ERP is TRUE?",
+    "question": "Quan điểm nào sau đây về mối liên hệ giữa phân hệ CRM trên ERP là ĐÚNG?",
     "options": [
-      "The CRM customer database should be separated from ERP",
-      "CRM is the best foundation to build ERP",
-      "ERP can operate without needing a CRM module",
-      "CRM should not be separated from ERP"
+      "Cơ sở dữ liệu khách hàng của CRM nên tách riêng ra so với ERP",
+      "CRM là nền tảng tốt nhất để phát triển ERP",
+      "ERP có thể vận hành mà không cần có phân hệ CRM",
+      "CRM không nên tách riêng biệt so với ERP"
     ],
     "answer": 3,
     "points": 0.2,
@@ -5444,12 +5444,12 @@
   },
   {
     "id": 318,
-    "question": "CUSTOMER LEAD TIME represents which of the following time intervals?",
+    "question": "CUSTOMER LEAD TIME thể hiện khoảng thời gian nào sau đây?",
     "options": [
-      "Transit time",
-      "Picking and packing time",
-      "Loading time",
-      "Promised delivery time to the customer upon receiving a Sales Order"
+      "Thời gian trung chuyển",
+      "Thời gian gom hàng và đóng gói",
+      "Thời gian chất hàng",
+      "Thời gian giao hàng hứa với khách khi nhận đơn hàng (Sales Order)"
     ],
     "answer": 3,
     "points": 0.2,
@@ -5461,12 +5461,12 @@
   },
   {
     "id": 319,
-    "question": "Where is the selling price of a product configured?",
+    "question": "Giá bán của sản phẩm được cấu hình ở:",
     "options": [
-      "In the Sale Price field of Product Master Data",
-      "In Price List Master Data",
-      "In the Cost Price field of Product Master Data",
-      "None of the above"
+      "Trường Sale Price trong Product Master Data",
+      "Trong Price List Master Data",
+      "Trường Cost Price trong Product Master Data",
+      "Không có đáp án"
     ],
     "answer": 0,
     "points": 0.2,
