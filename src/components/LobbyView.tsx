@@ -354,7 +354,7 @@ export const LobbyView: React.FC<LobbyViewProps> = ({ progress, onNavigate }) =>
       {/* Chapter Breakdown */}
       <section className="bf-panel" style={{ padding: 20 }}>
         <h3 className="font-display" style={{ fontSize: '1.6rem', margin: '0 0 14px', color: '#7dd3fc' }}>
-          BẢN ĐỒ TIẾN ĐỘ 6 CHƯƠNG ERP TRÊN ĐẠI DƯƠNG BLOX FRUITS
+          BẢN ĐỒ TIẾN ĐỘ 7 CHƯƠNG ERP TRÊN ĐẠI DƯƠNG BLOX FRUITS
         </h3>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 12 }}>
           {Object.entries(CHAPTER_INFO).map(([chKey, info]) => {

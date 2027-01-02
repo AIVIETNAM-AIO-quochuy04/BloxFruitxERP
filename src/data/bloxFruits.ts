@@ -37,6 +37,12 @@ export const CHAPTER_INFO: Record<number, { title: string; sea: string; island: 
     island: 'Floating Turtle & Tiki Outpost',
     color: '#f43f5e',
   },
+  7: {
+    title: 'Chương 7: Đề Thi Thật UIT 21–22 & 22–23 (English)',
+    sea: 'Third Sea',
+    island: 'Mirage Island (Final Exam)',
+    color: '#22d3ee',
+  },
 };
 
 export const DEVIL_FRUITS: DevilFruit[] = [

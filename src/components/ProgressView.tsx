@@ -376,7 +376,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
       {/* Chapter-by-Chapter Stacked Bars */}
       <section className="bf-panel" style={{ padding: 20, marginBottom: 22 }}>
         <h2 className="font-display" style={{ fontSize: '1.45rem', margin: '0 0 14px', color: '#7dd3fc' }}>
-          THỐNG KÊ CHI TIẾT THEO 6 CHƯƠNG ERP
+          THỐNG KÊ CHI TIẾT THEO 7 CHƯƠNG ERP
         </h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: 12 }}>
           {Object.entries(CHAPTER_INFO).map(([chKey, info]) => {
@@ -445,7 +445,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
                 fontWeight: 700,
               }}
             >
-              <option value="all">Tất cả 6 Chương</option>
+              <option value="all">Tất cả 7 Chương</option>
               {Object.entries(CHAPTER_INFO).map(([k, v]) => (
                 <option key={k} value={k}>
                   Chương {k}

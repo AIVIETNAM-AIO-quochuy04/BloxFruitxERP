@@ -5152,5 +5152,328 @@
     "chapter": 3,
     "timeMin": 0.5,
     "images": []
+  },
+  {
+    "id": 301,
+    "question": "An ERP system helps to:",
+    "options": [
+      "Meet diverse customer needs",
+      "Resolve conflicts between departments",
+      "Automate business processes and functions, process information, etc.",
+      "All of the above"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 302,
+    "question": "What does the concept of MRP run mean?",
+    "options": [
+      "Calculating lead time for production",
+      "Creating procurement orders (Manufacturing Order or Purchase Order) with the required order or production quantities",
+      "A method that is triggered automatically or manually",
+      "Calculating the quantities of raw materials needed for production"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 303,
+    "question": "Which of the following objects does a warehouse manager use to record goods receipt?",
+    "options": [
+      "Supplier Invoice",
+      "Delivery",
+      "Purchase Order",
+      "Incoming Shipment / Inbound Delivery"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 304,
+    "question": "Accounts Payable account (TK 331) is used to record payables for which of the following entities?",
+    "options": [
+      "Vendor / Supplier",
+      "Other entities",
+      "Employees",
+      "Customers"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 305,
+    "question": "In the Production Process, which of the following is Transaction Data?",
+    "options": [
+      "Bill of Material (BOM)",
+      "Product information",
+      "Work Center",
+      "Production Order (Manufacturing Order)"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 306,
+    "question": "When a customer receives goods from the company and wants to know which customer Purchase Order this shipment belongs to, how should the company support the customer?",
+    "options": [
+      "There is no way to do this",
+      "No need to check, just deliver the goods",
+      "Manually review all of the customer's Purchase Orders together with the customer",
+      "Use the reference code field in the Delivery Order to store the customer's Purchase Order number"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 307,
+    "question": "Planning of Production Program refers to:",
+    "options": [
+      "Production strategies such as MTO (Make-to-Order) & MTS (Make-to-Stock)",
+      "Determining the quantity of raw materials to manufacture",
+      "Determining the quantity of raw materials to purchase",
+      "All other answers are incorrect"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 3,
+    "rawDifficulty": 3,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 308,
+    "question": "A Request for Quotation (RFQ) can have:",
+    "options": [
+      "Only one corresponding Purchase Order",
+      "More than one Quotation",
+      "Only one Vendor / Supplier",
+      "Only one corresponding Quotation"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 309,
+    "question": "In the Procurement Process, which of the following documents does NOT interact with the Accounting (FI) module?",
+    "options": [
+      "Invoice",
+      "Payment document (Payment Voucher / Debit Advice)",
+      "Purchase Order",
+      "Goods Receipt (Inbound Delivery)"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 310,
+    "question": "Which of the following is a cost incurred when implementing an ERP system?",
+    "options": [
+      "Hardware",
+      "Consulting",
+      "Training",
+      "All of the above"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 311,
+    "question": "Which of the following statements about ERP usage is TRUE?",
+    "options": [
+      "ERP systems are used only by large organizations",
+      "ERP systems are used in both large and small organizations",
+      "ERP systems are used only by small organizations",
+      "ERP systems are used only for long-term planning"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 312,
+    "question": "Which of the following is the \"CORE\" of an ERP system?",
+    "options": [
+      "People and end-users",
+      "Customers",
+      "Database",
+      "Information"
+    ],
+    "answer": 2,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 313,
+    "question": "What is the fundamental difference in an organization before and after implementing ERP?",
+    "options": [
+      "Databases between departments can be shared with each other",
+      "A centralized database for all departments",
+      "Departments do not have to be in the same geographical location",
+      "All of the above"
+    ],
+    "answer": 1,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 314,
+    "question": "In the CRM module, the concept of Account refers to which entity?",
+    "options": [
+      "Customer company, business partner, or even competitor",
+      "Accounting ledger account",
+      "Bank account",
+      "User account"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 315,
+    "question": "In the CRM module on ERP, the concept of Lead refers to:",
+    "options": [
+      "Sales contact / initial sales prospect",
+      "Leader of the customer's company",
+      "Sales Opportunity",
+      "Expected delivery time"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 316,
+    "question": "In the Sales Process, which of the following is Master Data?",
+    "options": [
+      "Customer Master Data (Customer List)",
+      "Quotation",
+      "Invoice",
+      "Delivery Order"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 1,
+    "rawDifficulty": 1,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 317,
+    "question": "Which of the following views about the relationship between the CRM module and ERP is TRUE?",
+    "options": [
+      "The CRM customer database should be separated from ERP",
+      "CRM is the best foundation to build ERP",
+      "ERP can operate without needing a CRM module",
+      "CRM should not be separated from ERP"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 318,
+    "question": "CUSTOMER LEAD TIME represents which of the following time intervals?",
+    "options": [
+      "Transit time",
+      "Picking and packing time",
+      "Loading time",
+      "Promised delivery time to the customer upon receiving a Sales Order"
+    ],
+    "answer": 3,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
+  },
+  {
+    "id": 319,
+    "question": "Where is the selling price of a product configured?",
+    "options": [
+      "In the Sale Price field of Product Master Data",
+      "In Price List Master Data",
+      "In the Cost Price field of Product Master Data",
+      "None of the above"
+    ],
+    "answer": 0,
+    "points": 0.2,
+    "difficulty": 2,
+    "rawDifficulty": 2,
+    "chapter": 7,
+    "timeMin": 1.0,
+    "images": []
   }
 ]

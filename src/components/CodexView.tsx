@@ -104,7 +104,7 @@ export const CodexView: React.FC<CodexViewProps> = ({ progress }) => {
             fontWeight: 700,
           }}
         >
-          <option value="all">Tất cả 6 Chương</option>
+          <option value="all">Tất cả 7 Chương</option>
           {Object.entries(CHAPTER_INFO).map(([k, v]) => (
             <option key={k} value={k}>
               {v.title}

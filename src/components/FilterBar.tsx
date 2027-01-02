@@ -45,7 +45,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({ filter, onChange, wrongCou
           fontWeight: 700,
         }}
       >
-        <option value="all">Tất cả 6 Chương (299 câu)</option>
+        <option value="all">Tất cả 7 Chương (318 câu)</option>
         {Object.entries(CHAPTER_INFO).map(([ch, info]) => (
           <option key={ch} value={ch}>
             {info.title}
